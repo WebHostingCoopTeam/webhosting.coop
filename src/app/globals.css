@@ -345,3 +345,69 @@ div:has(> div > ul[role="tablist"]) { clear: both; }
 @media (min-width: 640px) { .sm\:ml-1\/12 { margin-left: 8.333333%; } .sm\:ml-2\/12 { margin-left: 16.666667%; } }
 @media (min-width: 768px) { .md\:ml-1\/12 { margin-left: 8.333333%; } .md\:ml-2\/12 { margin-left: 16.666667%; } .md\:ml-3\/12 { margin-left: 25%; } }
 @media (min-width: 1024px) { .lg\:ml-1\/12 { margin-left: 8.333333%; } .lg\:ml-2\/12 { margin-left: 16.666667%; } .lg\:ml-3\/12 { margin-left: 25%; } }
+
+/* Minor-polish round (live-site deltas). */
+/* (7) Home hero: lighten the scrim toward the bright corridor photo;
+   a soft bottom gradient + text shadow keeps the headline legible. */
+.mainbg {
+  background-image:
+    linear-gradient(180deg, rgb(0 60 90 / 0.12), rgb(0 60 90 / 0.34)),
+    url("/images/dedicated-hosting/dedicated-banner3.jpg");
+}
+.mainbg h1, .mainbg h2 { text-shadow: 0 2px 14px rgb(0 30 50 / 0.65); }
+/* (5) Website-hosting banner art: fade the hard flat bottom edge of
+   the globe/browser/envelope composite into the banner background. */
+.websitebannerimg img {
+  width: 94%;
+  margin-inline: auto;
+  filter: drop-shadow(0 18px 24px rgb(0 0 0 / 0.35));
+  -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent 99%);
+  mask-image: linear-gradient(180deg, #000 78%, transparent 99%);
+}
+/* (1) Building-tools icons: uniform size, centered over labels. */
+.server-addons { text-align: center; }
+.server-addons svg, .server-addons img {
+  width: 120px; height: 120px; margin-inline: auto;
+}
+.server-addons h4 { margin-top: 0.5rem; }
+/* (2) Advantages composites: render below natural size, centered and
+   vertically aligned with the copy so the layered artwork (envelope/
+   globe over racks, speedometer over browser) reads as one
+   illustration instead of crowding the text column. */
+.subfeatures { align-items: center; }
+.subfeatures img.website-features,
+.subfeatures img.speed,
+.subfeatures img.redundancy,
+.subfeatures img.security {
+  max-width: min(380px, 100%);
+  margin-inline: auto;
+}
+/* (3) Network map: the artwork's legend text is white, so the section
+   sits on the legacy dark-blue surface (with the footer grid texture);
+   the SVG viewBox is widened so "Ashburn, VA" is no longer clipped. */
+#network-datacenter {
+  background:
+    repeating-linear-gradient(0deg, rgb(255 255 255 / 0.05) 0 1px, transparent 1px 28px),
+    repeating-linear-gradient(90deg, rgb(255 255 255 / 0.05) 0 1px, transparent 1px 28px),
+    linear-gradient(180deg, var(--whc-primary-dark), var(--whc-primary-deep));
+  color: var(--whc-primary-100);
+}
+#network-datacenter h3 { color: #fff; }
+#network-datacenter .network-map { width: 100%; height: auto; }
+#network-datacenter .datacenter img { border-radius: 0; }
+/* (8) Partner logos: optical sizing — the source PNGs share a canvas
+   but their artwork heights vary 28-73px, so equal box heights made
+   Microsoft/cPanel tiny. Per-logo heights equalize visual weight. */
+.index-logos {
+  display: flex; flex-wrap: wrap; align-items: center;
+  justify-content: center; gap: 1rem 2.25rem;
+}
+.index-logos img { margin: 0; width: auto; }
+.index-logos .logo-google { height: 56px; }
+.index-logos .logo-intel { height: 44px; }
+.index-logos .logo-cisco { height: 46px; }
+.index-logos .logo-cpanel { height: 80px; }
+.index-logos .logo-odin { height: 60px; }
+.index-logos .logo-microsoft { height: 76px; }
+.index-logos .logo-openstack { height: 42px; }
+.mainbg .video-btn { display: block; margin-inline: auto; }
