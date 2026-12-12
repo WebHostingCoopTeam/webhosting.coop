@@ -27,37 +27,37 @@ export default function CloudHostingPage() {
                     Host Your Website or App with Cloud Hosting
                   </h1>
                   <p>
-                    Starting at
+                    Starting at{' '}
                     <strong>
                       $10/month
                     </strong>
                   </p>
                   <ul>
                     <li>
-                      <Icon name="check" />
+                      <Icon name="check" />{' '}
                       <strong>
                         Deploy
-                      </strong>
+                      </strong>{' '}
                       to Multiple Regions
                     </li>
                     <li>
-                      <Icon name="check" />
+                      <Icon name="check" />{' '}
                       <strong>
                         SSD
-                      </strong>
+                      </strong>{' '}
                       Powered
                     </li>
                     <li>
-                      <Icon name="check" />
+                      <Icon name="check" />{' '}
                       <strong>
                         Root
-                      </strong>
+                      </strong>{' '}
                       Administrative Access
                     </li>
                   </ul>
                   <div>
                     <a href="#hosting-plans" className="btn btn-contrast rounded btn-order" style={{ margin: "20px 0 0 0" }}>
-                      <Icon name="search" />
+                      <Icon name="search" />{' '}
                       View Cloud Hosting
                     </a>
                   </div>
@@ -132,7 +132,7 @@ export default function CloudHostingPage() {
                         Cloud 1
                       </h2>
                       <p className="price">
-                        $10
+                        $10{' '}
                         <span className="mo">
                           /mo
                         </span>
@@ -146,7 +146,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         2
-                      </span>
+                      </span>{' '}
                       VCPU
                     </div>
                   </div>
@@ -154,7 +154,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         8GB
-                      </span>
+                      </span>{' '}
                       RAM
                     </div>
                   </div>
@@ -162,7 +162,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         64GB
-                      </span>
+                      </span>{' '}
                       Disk Space
                     </div>
                   </div>
@@ -170,7 +170,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full px-3">
                       <p>
                         <a href="https://dashboard.webhosting.coop/index.php/store/web-hosting/webhostingcoop-membership-cpanel-account" className="btn btn-contrast rounded btn-order">
-                          Order Now!
+                          Order Now!{' '}
                           <Icon name="chevron-right" />
                         </a>
                       </p>
@@ -188,7 +188,7 @@ export default function CloudHostingPage() {
                         Cloud 2
                       </h2>
                       <p className="price">
-                        $25
+                        $25{' '}
                         <span className="mo">
                           /mo
                         </span>
@@ -202,7 +202,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         6
-                      </span>
+                      </span>{' '}
                       VCPU
                     </div>
                   </div>
@@ -210,7 +210,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         16GB
-                      </span>
+                      </span>{' '}
                       RAM
                     </div>
                   </div>
@@ -218,7 +218,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         120GB
-                      </span>
+                      </span>{' '}
                       Disk Space
                     </div>
                   </div>
@@ -226,7 +226,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full px-3">
                       <p>
                         <a href="https://dashboard.webhosting.coop/index.php/store/web-hosting/webhostingcoop-membership-cpanel-account" className="btn btn-contrast rounded btn-order">
-                          Order Now!
+                          Order Now!{' '}
                           <Icon name="chevron-right" />
                         </a>
                       </p>
@@ -244,7 +244,7 @@ export default function CloudHostingPage() {
                         Cloud 3
                       </h2>
                       <p className="price">
-                        $50
+                        $50{' '}
                         <span className="mo">
                           /mo
                         </span>
@@ -258,7 +258,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         10
-                      </span>
+                      </span>{' '}
                       Core VCPU
                     </div>
                   </div>
@@ -266,7 +266,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         32BG
-                      </span>
+                      </span>{' '}
                       RAM
                     </div>
                   </div>
@@ -274,7 +274,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         256GB
-                      </span>
+                      </span>{' '}
                       Disk Space
                     </div>
                   </div>
@@ -282,7 +282,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full px-3" style={{ paddingBottom: "26px" }}>
                       <p>
                         <a href="https://dashboard.webhosting.coop/index.php/store/web-hosting/webhostingcoop-membership-cpanel-account" className="btn btn-contrast rounded btn-order">
-                          Order Now!
+                          Order Now!{' '}
                           <Icon name="chevron-right" />
                         </a>
                       </p>
@@ -300,7 +300,7 @@ export default function CloudHostingPage() {
                         Cloud 4
                       </h2>
                       <p className="price">
-                        $75
+                        $75{' '}
                         <span className="mo">
                           /mo
                         </span>
@@ -314,7 +314,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         16
-                      </span>
+                      </span>{' '}
                       VCPU
                     </div>
                   </div>
@@ -322,7 +322,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         64GB
-                      </span>
+                      </span>{' '}
                       RAM
                     </div>
                   </div>
@@ -330,7 +330,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         512BG
-                      </span>
+                      </span>{' '}
                       Disk Space
                     </div>
                   </div>
@@ -338,7 +338,7 @@ export default function CloudHostingPage() {
                     <div className="lg:w-full px-3">
                       <p>
                         <a href="https://dashboard.webhosting.coop/index.php/store/web-hosting/webhostingcoop-membership-cpanel-account" className="btn btn-contrast rounded btn-order">
-                          Order Now!
+                          Order Now!{' '}
                           <Icon name="chevron-right" />
                         </a>
                       </p>
@@ -633,7 +633,7 @@ export default function CloudHostingPage() {
           <div className="-mx-3 flex flex-wrap">
             <div className="lg:w-6/12 md:w-6/12 sm:w-full w-full datacenter px-3">
               <img src="/images/dedicated-hosting/dc2.png" style={{ width: "100%" }} alt="" />
-              <YouTubeEmbed videoId="qPhbcosF68w" />
+              <YouTubeEmbed videoId="YUddTrEyuXk" />
             </div>
             <div className="lg:w-6/12 why-text px-3">
               <h3>
@@ -644,7 +644,7 @@ export default function CloudHostingPage() {
               </p>
               <p>
                 <a href="/datacenters-technology" className="btn btn-inverted-ghost btn-a">
-                  Learn More
+                  Learn More{' '}
                   <Icon name="chevron-right" />
                 </a>
               </p>

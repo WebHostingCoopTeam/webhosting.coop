@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@webhostingcoop/whc-theme':
-        specifier: ^0.1.1
-        version: 0.1.1(react@19.3.1)
+        specifier: ^0.1.2
+        version: 0.1.2(react@19.3.1)
       next:
         specifier: 15.5.12
         version: 15.5.12(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -358,8 +358,8 @@ packages:
   '@types/react@19.3.3':
     resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
 
-  '@webhostingcoop/whc-theme@0.1.1':
-    resolution: {integrity: sha512-JtfbxG7yuw6DLmmqImve7PN9cXSGSVFlJRWIgUPAVP7MbasmI5ltAT3h1IQ/sfFwwotRkS3+ldVCAyZ3f8AVPA==}
+  '@webhostingcoop/whc-theme@0.1.2':
+    resolution: {integrity: sha512-sgYy0pqFe6bmWLIFZxxVN4Bqwfs2G33X5Va7eOLmr6QgTHielinbdeUMdQHZ2WOnCbq90gdy8VBxHaXWfZ4jtA==}
     engines: {node: '>=18'}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
@@ -793,7 +793,7 @@ snapshots:
     dependencies:
       csstype: 3.2.4
 
-  '@webhostingcoop/whc-theme@0.1.1(react@19.3.1)':
+  '@webhostingcoop/whc-theme@0.1.2(react@19.3.1)':
     optionalDependencies:
       react: 19.3.1
 

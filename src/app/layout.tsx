@@ -60,9 +60,6 @@ const FOOTER_LOCAL_NAV: [string, string, string][] = [
   // Legacy /knowledgebase was a dead link.
   ["/support", "Knowledgebase", "Knowledgebase"],
   ["/report-abuse", "Report Abuse", "Report Abuse"],
-  ["https://www.facebook.com/Webhostingcoop/", "Facebook", "Facebook"],
-  ["https://twitter.com/webhostingcoop", "Twitter", "Twitter"],
-  ["https://www.linkedin.com/company/webhostingcoop", "Linkedin", "LinkedIn"],
 ];
 
 export default function RootLayout({ children }: { children: ReactNode }) {
@@ -76,9 +73,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       </head>
       <body className="font-sans text-body antialiased">
         <ThemeProvider>
-          <TopBar site="main" />
+          <TopBar site="main" showThemeChooser />
           <Header
             site="main"
+            showThemeChooser={false}
             logoSrc="/images/template/new-logo.svg"
             localNav={
               <>

@@ -288,3 +288,60 @@
     .col-lg-pull-5 { order: 1; }
   }
 }
+
+@layer components {
+  /* Bootstrap-conversion layout repair: converted columns became fractional widths
+     utilities, but many parents are not flex rows (legacy float grid).
+     Floating fractional columns restores the legacy layout; float is
+     ignored inside flex parents, so true rows are unaffected. */
+  div[class*="/12"] { float: left; }
+  .section::after, .featured-products::after { content: ""; display: table; clear: both; }
+  .index-logos img { display: inline-block; vertical-align: middle; }
+  .show { text-align: center; }
+  .show h2 { font-size: 1.15rem; text-transform: uppercase; }
+  .show h2 a { color: var(--whc-ink); text-decoration: none; }
+  .show img { max-height: 110px; width: auto; margin-inline: auto; }
+  .btn-order, .btn-ghost { border-radius: 999px; }
+  .btn-ghost { text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.03em; }
+  .btn svg { margin-inline: 0.3em; }
+  .mainbg, #website-banner, #dedicated-banner, #cloud-banner, #enterprise-banner {
+    background-image: linear-gradient(rgb(0 60 90 / 0.38), rgb(0 60 90 / 0.38)),
+      url("/images/dedicated-hosting/dedicated-banner3.jpg");
+  }
+  #enterprise-banner {
+    background-image: linear-gradient(rgb(0 60 90 / 0.38), rgb(0 60 90 / 0.38)),
+      url("/images/enterprise-hosting/enterprisebg.jpg");
+  }
+  #testimonials { background: var(--whc-surface); }
+  #testimonials h5 { font-size: 1.55rem; font-style: italic; font-weight: 400; color: var(--whc-text); }
+  #testimonials .author { text-align: right; }
+  .feat-server, .feat-server2 {
+    background: var(--site-card-bg); border: 1px solid var(--whc-border);
+    border-radius: var(--whc-radius-lg); box-shadow: var(--whc-shadow);
+    padding: 1rem 1.25rem 1.5rem; text-align: center; height: 100%;
+  }
+  .feat-server .line-color, .feat-server .line-color1, .feat-server .line-color2,
+  .feat-server2 .line-color, .feat-server2 .line-color1, .feat-server2 .line-color2 { text-align: center; }
+  .mo { color: var(--whc-text); opacity: 0.75; }
+  .feat-txt { text-align: left; }
+  .feat-txt p { text-align: left; }
+  .help-icons img { margin-inline: auto; }
+  .supportguy img { max-height: 280px; }
+  .datacenter img, .maindatacenter img { max-width: 100%; height: auto; }
+  /* Sticky sub-nav: solid, never ghosting */
+  #page-nav2 { background: var(--site-page-bg); box-shadow: 0 2px 8px rgb(0 0 0 / 0.08); }
+}
+@layer components {
+  .btn.btn-order, .btn.btn-ghost { border-radius: 999px; }
+  .banner-txt a { text-shadow: none; }
+  .feat-server, .feat-server2 { margin-inline: 12px; }
+}
+
+/* Unlayered: must beat Tailwind utilities layer (e.g. .rounded). */
+.btn.btn-order, .btn.btn-ghost { border-radius: 999px; }
+div:has(> ul[role="tablist"]) { clear: both; width: 100%; }
+div:has(> div > ul[role="tablist"]) { clear: both; }
+/* Fractional margin offsets (not Tailwind utilities). */
+@media (min-width: 640px) { .sm\:ml-1\/12 { margin-left: 8.333333%; } .sm\:ml-2\/12 { margin-left: 16.666667%; } }
+@media (min-width: 768px) { .md\:ml-1\/12 { margin-left: 8.333333%; } .md\:ml-2\/12 { margin-left: 16.666667%; } .md\:ml-3\/12 { margin-left: 25%; } }
+@media (min-width: 1024px) { .lg\:ml-1\/12 { margin-left: 8.333333%; } .lg\:ml-2\/12 { margin-left: 16.666667%; } .lg\:ml-3\/12 { margin-left: 25%; } }
