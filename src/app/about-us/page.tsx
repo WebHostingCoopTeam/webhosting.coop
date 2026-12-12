@@ -314,7 +314,7 @@ export default function AboutUsPage() {
                   </h4>
                   <p>
                     <small className="text-muted">
-                      <Icon name="time" />
+                      <Icon name="time" />{' '}
                       August 2011
                     </small>
                   </p>
@@ -337,7 +337,7 @@ export default function AboutUsPage() {
                   </h4>
                   <p>
                     <small className="text-muted">
-                      <Icon name="time" />
+                      <Icon name="time" />{' '}
                       August 2011
                     </small>
                   </p>
@@ -360,7 +360,7 @@ export default function AboutUsPage() {
                   </h4>
                   <p>
                     <small className="text-muted">
-                      <Icon name="time" />
+                      <Icon name="time" />{' '}
                       August 2011
                     </small>
                   </p>
@@ -383,7 +383,7 @@ export default function AboutUsPage() {
                   </h4>
                   <p>
                     <small className="text-muted">
-                      <Icon name="time" />
+                      <Icon name="time" />{' '}
                       August 2011
                     </small>
                   </p>
@@ -406,7 +406,7 @@ export default function AboutUsPage() {
                   </h4>
                   <p>
                     <small className="text-muted">
-                      <Icon name="time" />
+                      <Icon name="time" />{' '}
                       August 2011
                     </small>
                   </p>
@@ -429,7 +429,7 @@ export default function AboutUsPage() {
                   </h4>
                   <p>
                     <small className="text-muted">
-                      <Icon name="time" />
+                      <Icon name="time" />{' '}
                       August 2011
                     </small>
                   </p>
@@ -452,7 +452,7 @@ export default function AboutUsPage() {
                   </h4>
                   <p>
                     <small className="text-muted">
-                      <Icon name="time" />
+                      <Icon name="time" />{' '}
                       August 2011
                     </small>
                   </p>

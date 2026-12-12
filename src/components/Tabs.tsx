@@ -17,7 +17,7 @@ export default function Tabs({
   const vertical = orientation === "vertical";
 
   return (
-    <div className={vertical ? "flex flex-col gap-6 md:flex-row" : ""}>
+    <div className={vertical ? "flex w-full flex-col gap-6 md:flex-row" : "w-full"}>
       <ul
         role="tablist"
         aria-orientation={orientation}
@@ -38,8 +38,8 @@ export default function Tabs({
               onClick={() => setActive(i)}
               className={
                 active === i
-                  ? "w-full cursor-pointer rounded-whc bg-primary px-5 py-3 text-left font-bold text-white"
-                  : "w-full cursor-pointer rounded-whc bg-surface px-5 py-3 text-left font-bold text-ink hover:bg-primary-100 dark:hover:bg-primary-800"
+                  ? "w-full cursor-pointer border-l-4 border-primary bg-surface px-4 py-3 text-left font-bold text-primary"
+                  : "w-full cursor-pointer border-l-4 border-transparent px-4 py-3 text-left font-bold text-ink hover:bg-surface hover:text-primary"
               }
             >
               {label}

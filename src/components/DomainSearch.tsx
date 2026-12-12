@@ -16,7 +16,7 @@ export default function DomainSearch({ id }: { id: string }) {
       <div className="flex text-lg">
         <input
           type="text"
-          className="form-control main-input"
+          className="form-control main-input min-w-0 flex-1"
           name="domain"
           placeholder="eg. example.com"
           autoCapitalize="none"

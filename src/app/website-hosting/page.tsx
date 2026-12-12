@@ -26,37 +26,37 @@ export default function WebsiteHostingPage() {
                     Get a Website Online Today With Website Hosting!
                   </h1>
                   <p>
-                    Starting at
+                    Starting at{' '}
                     <strong>
                       $50/year
                     </strong>
                   </p>
                   <ul>
                     <li>
-                      <Icon name="check" />
+                      <Icon name="check" />{' '}
                       <strong>
                         Free
-                      </strong>
+                      </strong>{' '}
                       Domain Name
                     </li>
                     <li>
-                      <Icon name="check" />
+                      <Icon name="check" />{' '}
                       <strong>
                         Unlimited
-                      </strong>
+                      </strong>{' '}
                       Email Accounts
                     </li>
                     <li>
-                      <Icon name="check" />
+                      <Icon name="check" />{' '}
                       <strong>
                         Detailed
-                      </strong>
+                      </strong>{' '}
                       Website Traffic Statistics
                     </li>
                   </ul>
                   <div>
                     <a href="#hosting-plans" className="btn btn-contrast rounded btn-order" style={{ margin: "20px 0 0 0" }}>
-                      <Icon name="search" />
+                      <Icon name="search" />{' '}
                       View Website Hosting
                     </a>
                   </div>
@@ -130,7 +130,7 @@ export default function WebsiteHostingPage() {
                         Basic
                       </h2>
                       <p className="price">
-                        $50
+                        $50{' '}
                         <span className="mo">
                           /year
                         </span>
@@ -144,7 +144,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         Free
-                      </span>
+                      </span>{' '}
                       Domain Name
                     </div>
                   </div>
@@ -152,7 +152,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         1
-                      </span>
+                      </span>{' '}
                       Website
                     </div>
                   </div>
@@ -160,7 +160,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         Unlimited
-                      </span>
+                      </span>{' '}
                       Disk Space & Bandwidth
                     </div>
                   </div>
@@ -168,7 +168,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         Unlimited
-                      </span>
+                      </span>{' '}
                       Email Addresses
                     </div>
                   </div>
@@ -176,7 +176,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         Free
-                      </span>
+                      </span>{' '}
                       SSL Certificate
                     </div>
                   </div>
@@ -184,7 +184,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full px-3">
                       <p>
                         <a href="https://dashboard.webhosting.coop/index.php/store/web-hosting/webhostingcoop-membership-cpanel-account" className="btn btn-contrast rounded btn-order">
-                          Order Now!
+                          Order Now!{' '}
                           <Icon name="chevron-right" />
                         </a>
                       </p>
@@ -202,7 +202,7 @@ export default function WebsiteHostingPage() {
                         Enhanced
                       </h2>
                       <p className="price">
-                        $75
+                        $75{' '}
                         <span className="mo">
                           /year
                         </span>
@@ -216,7 +216,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         Free
-                      </span>
+                      </span>{' '}
                       Domain Name
                     </div>
                   </div>
@@ -224,7 +224,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         20
-                      </span>
+                      </span>{' '}
                       Websites
                     </div>
                   </div>
@@ -232,7 +232,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         Unlimited
-                      </span>
+                      </span>{' '}
                       Disk Space & Bandwidth
                     </div>
                   </div>
@@ -240,7 +240,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         Unlimited
-                      </span>
+                      </span>{' '}
                       Email Addresses
                     </div>
                   </div>
@@ -248,7 +248,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         Free
-                      </span>
+                      </span>{' '}
                       SSL Certificate
                     </div>
                   </div>
@@ -256,7 +256,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full px-3" style={{ paddingBottom: "26px" }}>
                       <p>
                         <a href="https://dashboard.webhosting.coop/index.php/store/web-hosting/webhostingcoop-membership-cpanel-account" className="btn btn-contrast rounded btn-order">
-                          Order Now!
+                          Order Now!{' '}
                           <Icon name="chevron-right" />
                         </a>
                       </p>
@@ -274,7 +274,7 @@ export default function WebsiteHostingPage() {
                         Pro
                       </h2>
                       <p className="price">
-                        $100
+                        $100{' '}
                         <span className="mo">
                           /year
                         </span>
@@ -288,7 +288,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         Free
-                      </span>
+                      </span>{' '}
                       Domain Name
                     </div>
                   </div>
@@ -296,7 +296,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         Unlimited
-                      </span>
+                      </span>{' '}
                       Websites
                     </div>
                   </div>
@@ -304,7 +304,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         Unlimited
-                      </span>
+                      </span>{' '}
                       Disk Space & Bandwidth
                     </div>
                   </div>
@@ -312,7 +312,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         Unlimited
-                      </span>
+                      </span>{' '}
                       Email Addresses
                     </div>
                   </div>
@@ -320,7 +320,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         Free
-                      </span>
+                      </span>{' '}
                       SSL Certificate
                     </div>
                   </div>
@@ -328,7 +328,7 @@ export default function WebsiteHostingPage() {
                     <div className="lg:w-full px-3">
                       <p>
                         <a href="https://dashboard.webhosting.coop/index.php/store/web-hosting/webhostingcoop-membership-cpanel-account" className="btn btn-contrast rounded btn-order">
-                          Order Now!
+                          Order Now!{' '}
                           <Icon name="chevron-right" />
                         </a>
                       </p>
@@ -619,7 +619,7 @@ export default function WebsiteHostingPage() {
           <div className="-mx-3 flex flex-wrap">
             <div className="lg:w-6/12 md:w-6/12 sm:w-full w-full datacenter px-3">
               <img src="/images/dedicated-hosting/dc2.png" style={{ width: "100%" }} alt="" />
-              <YouTubeEmbed videoId="qPhbcosF68w" />
+              <YouTubeEmbed videoId="YUddTrEyuXk" />
             </div>
             <div className="lg:w-6/12 why-text px-3">
               <h3>
@@ -630,7 +630,7 @@ export default function WebsiteHostingPage() {
               </p>
               <p>
                 <a href="/datacenters-technology" className="btn btn-inverted-ghost btn-a">
-                  Learn More
+                  Learn More{' '}
                   <Icon name="chevron-right" />
                 </a>
               </p>

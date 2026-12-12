@@ -26,7 +26,7 @@ export default function HomePage() {
               Get Your Website Online Today!
             </h1>
             <h2>
-              Website Hosting Starting at
+              Website Hosting Starting at{' '}
               <strong>
                 $50/year!
               </strong>
@@ -42,7 +42,7 @@ export default function HomePage() {
           <div className="lg:w-full px-3">
             <div>
               <a href="/website-hosting" className="btn btn-contrast rounded btn-order" style={{ margin: "20px 0 0 0" }}>
-                <Icon name="search" />
+                <Icon name="search" />{' '}
                 View Website Hosting
               </a>
             </div>
@@ -81,7 +81,7 @@ export default function HomePage() {
                 </p>
                 <p>
                   <a href="/domain-names" className="btn btn-ghost btn-lg">
-                    View Domains
+                    View Domains{' '}
                     <Icon name="chevron-right" />
                   </a>
                 </p>
@@ -102,7 +102,7 @@ export default function HomePage() {
                 </p>
                 <p>
                   <a href="/website-hosting" className="btn btn-ghost btn-lg">
-                    View Hosting
+                    View Hosting{' '}
                     <Icon name="chevron-right" />
                   </a>
                 </p>
@@ -123,7 +123,7 @@ export default function HomePage() {
                 </p>
                 <p>
                   <a href="/cloud-hosting" className="btn btn-ghost btn-lg">
-                    View Hosting
+                    View Hosting{' '}
                     <Icon name="chevron-right" />
                   </a>
                 </p>
@@ -144,7 +144,7 @@ export default function HomePage() {
                 </p>
                 <p>
                   <a href="/dedicated-hosting" className="btn btn-ghost btn-lg">
-                    View Hosting
+                    View Hosting{' '}
                     <Icon name="chevron-right" />
                   </a>
                 </p>
@@ -165,7 +165,7 @@ export default function HomePage() {
                 </p>
                 <p>
                   <a href="/enterprise-hosting" className="btn btn-ghost btn-lg">
-                    View Hosting
+                    View Hosting{' '}
                     <Icon name="chevron-right" />
                   </a>
                 </p>
@@ -225,7 +225,7 @@ export default function HomePage() {
                       WebHosting.coop is a democratically controlled enterprise. Members can vote on important topics that affect the cooperative via our online TownHall. Have an idea for a new feature? We want to hear about it.
                     </p>
                     <a href="/about-coop" type="button" className="btn btn-ghost rounded btn-lg">
-                      Learn More
+                      Learn More{' '}
                       <Icon name="chevron-right" />
                     </a>
                   </div>
@@ -245,7 +245,7 @@ export default function HomePage() {
                       All profit is redistributed back into the company to help reassure and maintain a high quality of service. Any left over profit, at the end of the year, is to be given to the most voted charity.
                     </p>
                     <a href="/about-coop" type="button" className="btn btn-ghost rounded btn-lg">
-                      Learn More
+                      Learn More{' '}
                       <Icon name="chevron-right" />
                     </a>
                   </div>
@@ -265,7 +265,7 @@ export default function HomePage() {
                       WebHosting.coop operates one of the most redundant and efficient networks in the industry. With multi-region and multi-datacenter locations, WebHosting.coop ensures optimum uptime and recovery.
                     </p>
                     <a href="/datacenters-technology" type="button" className="btn btn-ghost rounded btn-lg">
-                      Learn More
+                      Learn More{' '}
                       <Icon name="chevron-right" />
                     </a>
                   </div>
@@ -285,7 +285,7 @@ export default function HomePage() {
                       All of our public meetings are held digitally online for everyone to see. It is then achieved in our online TownHall. Also, we will disclose important transparent business documents to our members.
                     </p>
                     <a href="/datacenters-technology" type="button" className="btn btn-ghost rounded btn-lg">
-                      Learn More
+                      Learn More{' '}
                       <Icon name="chevron-right" />
                     </a>
                   </div>

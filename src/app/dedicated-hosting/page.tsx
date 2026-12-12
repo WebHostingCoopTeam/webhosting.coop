@@ -26,37 +26,37 @@ export default function DedicatedHostingPage() {
                     Experience The Power Of Dedicated Hosting
                   </h1>
                   <p>
-                    Starting at
+                    Starting at{' '}
                     <strong>
                       $50/mo
                     </strong>
                   </p>
                   <ul>
                     <li>
-                      <Icon name="check" />
+                      <Icon name="check" />{' '}
                       <strong>
                         Full
-                      </strong>
+                      </strong>{' '}
                       Administrative Access
                     </li>
                     <li>
-                      <Icon name="check" />
+                      <Icon name="check" />{' '}
                       <strong>
                         High Performance
-                      </strong>
+                      </strong>{' '}
                       Hardware and Network
                     </li>
                     <li>
-                      <Icon name="check" />
+                      <Icon name="check" />{' '}
                       <strong>
                         Dedicated
-                      </strong>
+                      </strong>{' '}
                       Resources
                     </li>
                   </ul>
                   <div>
                     <a href="#hosting-plans" className="btn btn-contrast rounded btn-order" style={{ margin: "20px 0 0 0" }}>
-                      <Icon name="search" />
+                      <Icon name="search" />{' '}
                       View Dedicated Hosting
                     </a>
                   </div>
@@ -130,7 +130,7 @@ export default function DedicatedHostingPage() {
                         Best Value
                       </h2>
                       <p className="price">
-                        $50
+                        $50{' '}
                         <span className="mo">
                           /mo
                         </span>
@@ -147,7 +147,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         Xeon Quad
-                      </span>
+                      </span>{' '}
                       Core (E3-1271v3)
                     </div>
                   </div>
@@ -155,7 +155,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         3.5 GHz
-                      </span>
+                      </span>{' '}
                       Processors
                     </div>
                   </div>
@@ -163,7 +163,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         8GB
-                      </span>
+                      </span>{' '}
                       RAM
                     </div>
                   </div>
@@ -171,7 +171,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         1 TB
-                      </span>
+                      </span>{' '}
                       SATA Drive
                     </div>
                   </div>
@@ -179,7 +179,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         30TB
-                      </span>
+                      </span>{' '}
                       Outbound Bandwidth
                     </div>
                   </div>
@@ -187,7 +187,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full px-3">
                       <p>
                         <a href="https://dashboard.webhosting.coop/index.php/store/web-hosting/webhostingcoop-membership-cpanel-account" className="btn btn-contrast rounded btn-order">
-                          Order Now!
+                          Order Now!{' '}
                           <Icon name="chevron-right" />
                         </a>
                       </p>
@@ -205,7 +205,7 @@ export default function DedicatedHostingPage() {
                         High Performance
                       </h2>
                       <p className="price">
-                        $100
+                        $100{' '}
                         <span className="mo">
                           /mo
                         </span>
@@ -222,7 +222,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         Xeon Quad
-                      </span>
+                      </span>{' '}
                       Core (E3-1271v3)
                     </div>
                   </div>
@@ -230,7 +230,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         3.5 GHz
-                      </span>
+                      </span>{' '}
                       Processors
                     </div>
                   </div>
@@ -238,7 +238,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         8GB
-                      </span>
+                      </span>{' '}
                       RAM
                     </div>
                   </div>
@@ -246,7 +246,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         1 TB
-                      </span>
+                      </span>{' '}
                       SATA Drive
                     </div>
                   </div>
@@ -254,7 +254,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         30TB
-                      </span>
+                      </span>{' '}
                       Outbound Bandwidth
                     </div>
                   </div>
@@ -262,7 +262,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full px-3" style={{ paddingBottom: "26px" }}>
                       <p>
                         <a href="https://dashboard.webhosting.coop/index.php/store/web-hosting/webhostingcoop-membership-cpanel-account" className="btn btn-contrast rounded btn-order">
-                          Order Now!
+                          Order Now!{' '}
                           <Icon name="chevron-right" />
                         </a>
                       </p>
@@ -280,7 +280,7 @@ export default function DedicatedHostingPage() {
                         Extreme Power
                       </h2>
                       <p className="price">
-                        $150
+                        $150{' '}
                         <span className="mo">
                           /mo
                         </span>
@@ -297,7 +297,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         Xeon Quad
-                      </span>
+                      </span>{' '}
                       Core (E3-1271v3)
                     </div>
                   </div>
@@ -305,7 +305,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         3.5 GHz
-                      </span>
+                      </span>{' '}
                       Processors
                     </div>
                   </div>
@@ -313,7 +313,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         8GB
-                      </span>
+                      </span>{' '}
                       RAM
                     </div>
                   </div>
@@ -321,7 +321,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color2 px-3">
                       <span className="font-bold">
                         1 TB
-                      </span>
+                      </span>{' '}
                       SATA Drive
                     </div>
                   </div>
@@ -329,7 +329,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full line-color1 px-3">
                       <span className="font-bold">
                         30TB
-                      </span>
+                      </span>{' '}
                       Outbound Bandwidth
                     </div>
                   </div>
@@ -337,7 +337,7 @@ export default function DedicatedHostingPage() {
                     <div className="lg:w-full px-3">
                       <p>
                         <a href="https://dashboard.webhosting.coop/index.php/store/web-hosting/webhostingcoop-membership-cpanel-account" className="btn btn-contrast rounded btn-order">
-                          Order Now!
+                          Order Now!{' '}
                           <Icon name="chevron-right" />
                         </a>
                       </p>
@@ -629,7 +629,7 @@ export default function DedicatedHostingPage() {
           <div className="-mx-3 flex flex-wrap">
             <div className="lg:w-6/12 md:w-6/12 sm:w-full w-full datacenter px-3">
               <img src="/images/dedicated-hosting/dc2.png" style={{ width: "100%" }} alt="" />
-              <YouTubeEmbed videoId="qPhbcosF68w" />
+              <YouTubeEmbed videoId="YUddTrEyuXk" />
             </div>
             <div className="lg:w-6/12 why-text px-3">
               <h3>
@@ -640,7 +640,7 @@ export default function DedicatedHostingPage() {
               </p>
               <p>
                 <a href="/datacenters-technology" className="btn btn-inverted-ghost btn-a">
-                  Learn More
+                  Learn More{' '}
                   <Icon name="chevron-right" />
                 </a>
               </p>
