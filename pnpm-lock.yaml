@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@webhostingcoop/whc-theme':
+        specifier: github:WebHostingCoopTeam/whc-theme#d08fbbd10d1ceaf44f7ad7a2f10998e52d1ad329
+        version: https://codeload.github.com/WebHostingCoopTeam/whc-theme/tar.gz/d08fbbd10d1ceaf44f7ad7a2f10998e52d1ad329(react@19.3.1)
       next:
         specifier: 15.5.12
         version: 15.5.12(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -354,6 +357,16 @@ packages:
 
   '@types/react@19.3.3':
     resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
+
+  '@webhostingcoop/whc-theme@https://codeload.github.com/WebHostingCoopTeam/whc-theme/tar.gz/d08fbbd10d1ceaf44f7ad7a2f10998e52d1ad329':
+    resolution: {tarball: https://codeload.github.com/WebHostingCoopTeam/whc-theme/tar.gz/d08fbbd10d1ceaf44f7ad7a2f10998e52d1ad329}
+    version: 0.1.0
+    engines: {node: '>=18'}
+    peerDependencies:
+      react: ^18.0.0 || ^19.0.0
+    peerDependenciesMeta:
+      react:
+        optional: true
 
   caniuse-lite@1.0.30001832:
     resolution: {integrity: sha512-0KbDOsXFf/+Ix/qEevRwpAiXFlsOzDcLU0dJsM9uc8G4q+6lzuJ60mz0qZoRPmdXD4lrd6Vl5iC1fn1zw8Qgvw==}
@@ -780,6 +793,10 @@ snapshots:
   '@types/react@19.3.3':
     dependencies:
       csstype: 3.2.4
+
+  '@webhostingcoop/whc-theme@https://codeload.github.com/WebHostingCoopTeam/whc-theme/tar.gz/d08fbbd10d1ceaf44f7ad7a2f10998e52d1ad329(react@19.3.1)':
+    optionalDependencies:
+      react: 19.3.1
 
   caniuse-lite@1.0.30001832: {}
 

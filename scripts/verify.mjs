@@ -67,7 +67,9 @@ for (const [route, html] of htmlByRoute) {
 console.log(`internal links/assets: ${internal}, dead: ${dead}, internal .php hrefs: ${phpHrefs}`);
 console.log(`anchors checked: ${anchors}, dead: ${deadAnchors}`);
 
-const BANNED = [/jquery/i, /chaport/i, /UA-74901010/, /plus\.google/, /placehold\.it/, /uifaces/, /baguette/i];
+// Note: /bootstrap/ alone is not banned -- "Bootstrap" is timeline copy
+// on About Us; only the library assets are.
+const BANNED = [/jquery/i, /bootstrap(\.min)?\.(css|js)/i, /chaport/i, /UA-74901010/, /plus\.google/, /placehold\.it/, /uifaces/, /baguette/i, /tech\.webhosting\.coop/];
 function walk(dir, exts, acc = []) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     const p = join(dir, entry.name);

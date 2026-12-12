@@ -1,18 +1,54 @@
 /*
  * Tailwind v4 entry: the shared @webhostingcoop/whc-theme package imports
- * Tailwind itself plus the --whc-* tokens and @theme mapping. Pinned to a
- * git commit until the package is published (then switch to ^0.1.0).
+ * Tailwind itself plus the --whc-* tokens, @theme mapping, chrome/chooser
+ * component styles, and the class-keyed dark: variant. Pinned to a git
+ * commit until the package is published (then switch to ^0.1.0).
  */
 @import "@webhostingcoop/whc-theme/tailwind-v4.css";
 
 @layer base {
+  /*
+   * Site-local surface tokens (the DESIGN.md white delta, now
+   * preset-aware): the brand-light preset keeps the legacy white page,
+   * cards, inputs, TLD boxes, timeline panels, and sticky sub-nav.
+   * Every other preset (parchment/solarized and the dark presets)
+   * resolves those surfaces from the theme tokens instead, so picking
+   * a preset repaints the whole page rather than leaving literal-white
+   * islands. themeInitScript stamps data-theme before first paint, so
+   * there is no flash of the wrong surface.
+   */
+  :root {
+    --site-page-bg: #ffffff;
+    --site-card-bg: #ffffff;
+    --site-input-bg: #ffffff;
+    --site-subnav-bg: rgb(255 255 255 / 0.96);
+  }
+  html[data-theme]:not([data-theme="whc-light"]) {
+    --site-page-bg: var(--whc-bg);
+    --site-card-bg: var(--whc-surface);
+    --site-input-bg: var(--whc-bg);
+    --site-subnav-bg: color-mix(in srgb, var(--whc-bg) 96%, transparent);
+  }
   body {
     font-family: var(--whc-font-sans);
     color: var(--whc-text);
-    /* Legacy page background is white; the theme's --whc-bg is a warm
-       off-white (#f8f7f4) from the blog, so keep white here. */
-    background: #ffffff;
+    background: var(--site-page-bg);
     line-height: 1.6;
+  }
+  /*
+   * The header logo artwork has dark lettering for light surfaces;
+   * dark presets get the white-lettered footer artwork instead (same
+   * logo, byte-identical to the whc-theme package asset).
+   */
+  .dark .whc-logo-img:not(.whc-logo-img-footer) {
+    content: url("/images/template/new-footer-logo.svg");
+  }
+  /* Third-party vendor logos in the home strip are dark-on-transparent;
+     keep them on a light backing in dark presets. */
+  .dark .index-logos img {
+    background: #ffffff;
+    border-radius: var(--whc-radius);
+    padding: 0.25rem 0.5rem;
   }
   h1, h2, h3, h4, h5, h6 {
     color: var(--whc-ink);
@@ -86,7 +122,7 @@
     text-decoration: none;
     cursor: pointer;
     background: var(--whc-surface);
-    color: var(--whc-primary-deep);
+    color: var(--whc-ink);
   }
   .btn:hover { filter: brightness(1.07); }
   .btn-contrast, .btn.search {
@@ -117,7 +153,8 @@
     border: 1px solid var(--whc-border);
     border-radius: var(--whc-radius);
     font: inherit;
-    background: #fff;
+    background: var(--site-input-bg);
+    color: var(--whc-text);
   }
   .main-input { margin-bottom: 0; border-radius: var(--whc-radius) 0 0 var(--whc-radius); }
   .domainform { margin: 1rem 0; }
@@ -125,7 +162,7 @@
   /* In-page sub navigation (legacy #page-nav2). */
   #page-nav2 {
     position: sticky; top: 0; z-index: 30;
-    background: rgb(255 255 255 / 0.96);
+    background: var(--site-subnav-bg);
     border-bottom: 1px solid var(--whc-border);
   }
   .page-nav ul {
@@ -134,19 +171,19 @@
   }
   .page-nav a {
     display: block; padding: 0.75rem 0; font-weight: 700;
-    color: var(--whc-primary-deep); text-decoration: none;
+    color: var(--whc-ink); text-decoration: none;
   }
   .page-nav a:hover { color: var(--whc-primary); }
 
   /* Pricing / feature rows. */
-  .price { font-size: 2.6rem; font-weight: 900; color: var(--whc-primary-deep); }
+  .price { font-size: 2.6rem; font-weight: 900; color: var(--whc-ink); }
   .mo { font-size: 1rem; font-weight: 400; color: var(--whc-muted); }
   .membership { color: var(--whc-muted); font-size: 0.95rem; }
   .line, .line-color, .line-color1, .line-color2, .line-color3 {
     border-top: 1px solid var(--whc-border);
     padding: 0.6rem 0;
   }
-  .price-table { border: 1px solid var(--whc-border); box-shadow: var(--whc-shadow); }
+  .price-table { background: var(--site-card-bg); border: 1px solid var(--whc-border); box-shadow: var(--whc-shadow); }
   .table-striped tbody tr:nth-child(odd) { background: var(--whc-surface); }
   .feat-img { text-align: center; }
   .feat-img img, .help-icons img { max-height: 72px; width: auto; }
@@ -160,7 +197,7 @@
   .datacenter img { border-radius: var(--whc-radius-lg); }
   .tld-col { padding: 0 0.35rem; margin-bottom: 0.7rem; }
   .tld-box {
-    background: #fff; color: var(--whc-text); text-align: center;
+    background: var(--site-card-bg); color: var(--whc-text); text-align: center;
     border: 1px solid var(--whc-border); border-radius: var(--whc-radius);
     overflow: hidden;
   }
@@ -185,12 +222,12 @@
   .card-container { perspective: 800px; margin-bottom: 1.5rem; }
   .card {
     border: 1px solid var(--whc-border); border-radius: var(--whc-radius-lg);
-    padding: 1.25rem; text-align: center; background: #fff;
+    padding: 1.25rem; text-align: center; background: var(--site-card-bg);
     box-shadow: var(--whc-shadow); height: 100%;
   }
   .card-img img, .img-circle { border-radius: 50%; }
   .card .profession, .card .motto { color: var(--whc-muted); }
-  .card .name { font-weight: 800; color: var(--whc-primary-deep); }
+  .card .name { font-weight: 800; color: var(--whc-ink); }
   .social-links { list-style: none; padding: 0; }
   .social-links li { display: inline-block; margin: 0 0.4rem; }
 
@@ -212,7 +249,7 @@
   .timeline-badge.info { background: var(--whc-primary-light); }
   .timeline-panel {
     border: 1px solid var(--whc-border); border-radius: var(--whc-radius-lg);
-    padding: 1rem 1.25rem; background: #fff;
+    padding: 1rem 1.25rem; background: var(--site-card-bg);
   }
   .timeline-title { margin-top: 0; }
   .text-muted { color: var(--whc-muted); }

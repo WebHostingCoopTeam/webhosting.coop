@@ -64,7 +64,7 @@ export default function GalleryLightbox({
           <button
             type="button"
             aria-label="Previous"
-            className="absolute left-4 cursor-pointer rounded-full bg-white/80 p-2 text-2xl text-primary-deep"
+            className="absolute left-4 cursor-pointer rounded-full bg-surface/90 p-2 text-2xl text-ink"
             onClick={(e) => {
               e.stopPropagation();
               setOpen((open - 1 + images.length) % images.length);
@@ -82,7 +82,7 @@ export default function GalleryLightbox({
           <button
             type="button"
             aria-label="Next"
-            className="absolute right-4 cursor-pointer rounded-full bg-white/80 p-2 text-2xl text-primary-deep"
+            className="absolute right-4 cursor-pointer rounded-full bg-surface/90 p-2 text-2xl text-ink"
             onClick={(e) => {
               e.stopPropagation();
               setOpen((open + 1) % images.length);
@@ -93,7 +93,7 @@ export default function GalleryLightbox({
           <button
             type="button"
             aria-label="Close"
-            className="absolute top-4 right-4 cursor-pointer rounded-full bg-white/80 p-2 text-2xl text-primary-deep"
+            className="absolute top-4 right-4 cursor-pointer rounded-full bg-surface/90 p-2 text-2xl text-ink"
             onClick={() => setOpen(null)}
           >
             <Icon name="remove" />

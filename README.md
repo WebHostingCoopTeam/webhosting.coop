@@ -15,11 +15,23 @@ blog): **Next.js 15.5.12, React 19.3.1, Tailwind CSS 4.1.18**
   `/about-us`, matching the old PHP URLs).
 - Tailwind v4 utilities are the styling system of record; bespoke section
   styling lives in `@layer components` in `src/app/globals.css`.
-- Design tokens (`--whc-*` CSS variables + Tailwind `@theme`) come from
-  the shared `@webhostingcoop/whc-theme` package, imported once in
-  `src/app/globals.css`. It is pinned to a git commit until published;
-  switch the dependency to `^0.1.0` once it is on npm. The page background
-  stays legacy white rather than the theme's warm off-white `--whc-bg`.
+- Design tokens (`--whc-*` CSS variables + Tailwind `@theme`), the
+  cross-site chrome (`TopBar`/`Header`/`Footer`, `site="main"`), and the
+  theme chooser come from the shared `@webhostingcoop/whc-theme`
+  package: CSS imported once in `src/app/globals.css`, chrome/provider
+  wired in `src/app/layout.tsx` with the no-FOUC `themeInitScript`.
+  It is pinned to a git commit until published; switch the dependency
+  to `^0.1.0` once it is on npm. Six presets (brand light default,
+  WHC dark, parchment, solarized, OLED, copper ember); first visits
+  follow `prefers-color-scheme`, picks persist in a
+  `Domain=.webhosting.coop` cookie. The brand-light page background
+  stays legacy white (site-local `--site-*` tokens in `globals.css`);
+  other presets resolve surfaces from the theme tokens. See DESIGN.md.
+- The unified chrome nav links `/hosting`, `/about`, `/contact`; alias
+  stubs (`public/hosting.html`, `about.html`, `contact.html`, plus
+  `.htaccess` 301s) forward those to the canonical legacy routes
+  `/website-hosting`, `/about-us`, `/contact-us`. Legacy destinations
+  outside the unified nav ride the chrome `localNav` slots.
 - Raleway via `next/font/google`; icons are inline SVG (`Icon` component).
   No legacy JS/CSS frameworks, icon fonts, or analytics/social SDKs.
 - `public/.htaccess` ships Apache/cPanel rules: extensionless URLs and

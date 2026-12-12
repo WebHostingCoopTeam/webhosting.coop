@@ -42,7 +42,7 @@ export default function Carousel({
         type="button"
         aria-label="Previous"
         onClick={() => go(-1)}
-        className="absolute top-1/2 left-0 -translate-y-1/2 cursor-pointer rounded-full bg-white/80 p-2 text-2xl text-primary-deep shadow-whc hover:bg-white"
+        className="absolute top-1/2 left-0 -translate-y-1/2 cursor-pointer rounded-full bg-surface/90 p-2 text-2xl text-ink shadow-whc hover:bg-surface"
       >
         <Icon name="chevron-left" />
       </button>
@@ -50,7 +50,7 @@ export default function Carousel({
         type="button"
         aria-label="Next"
         onClick={() => go(1)}
-        className="absolute top-1/2 right-0 -translate-y-1/2 cursor-pointer rounded-full bg-white/80 p-2 text-2xl text-primary-deep shadow-whc hover:bg-white"
+        className="absolute top-1/2 right-0 -translate-y-1/2 cursor-pointer rounded-full bg-surface/90 p-2 text-2xl text-ink shadow-whc hover:bg-surface"
       >
         <Icon name="chevron-right" />
       </button>

@@ -11,6 +11,11 @@ RewriteCond %{THE_REQUEST} \s/+([^?\s]+)\.php[\s?] [NC]
 RewriteRule ^ /%1 [R=301,L,NE]
 RewriteRule ^index\.php$ / [R=301,L]
 
+# Unified whc-theme chrome nav aliases -> canonical legacy routes.
+RewriteRule ^hosting/?$ /website-hosting [R=301,L]
+RewriteRule ^about/?$ /about-us [R=301,L]
+RewriteRule ^contact/?$ /contact-us [R=301,L]
+
 # Extensionless: /about-us -> /about-us.html when it exists.
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d

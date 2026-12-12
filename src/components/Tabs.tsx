@@ -39,7 +39,7 @@ export default function Tabs({
               className={
                 active === i
                   ? "w-full cursor-pointer rounded-whc bg-primary px-5 py-3 text-left font-bold text-white"
-                  : "w-full cursor-pointer rounded-whc bg-surface px-5 py-3 text-left font-bold text-primary-deep hover:bg-primary-100"
+                  : "w-full cursor-pointer rounded-whc bg-surface px-5 py-3 text-left font-bold text-ink hover:bg-primary-100 dark:hover:bg-primary-800"
               }
             >
               {label}

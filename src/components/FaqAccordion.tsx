@@ -28,7 +28,7 @@ export function FaqItem({
 }) {
   const [open, setOpen] = useState(defaultOpen);
   return (
-    <div className="mb-3 overflow-hidden rounded-whc border border-line bg-white">
+    <div className="mb-3 overflow-hidden rounded-whc border border-line bg-[var(--site-card-bg)]">
       <h4 className="m-0">
         <button
           type="button"
@@ -37,7 +37,7 @@ export function FaqItem({
           className={
             open
               ? "flex w-full cursor-pointer items-center justify-between gap-4 bg-primary px-5 py-4 text-left font-bold text-white"
-              : "flex w-full cursor-pointer items-center justify-between gap-4 bg-surface px-5 py-4 text-left font-bold text-primary-deep hover:bg-primary-100"
+              : "flex w-full cursor-pointer items-center justify-between gap-4 bg-surface px-5 py-4 text-left font-bold text-ink hover:bg-primary-100 dark:hover:bg-primary-800"
           }
         >
           <span>{title}</span>

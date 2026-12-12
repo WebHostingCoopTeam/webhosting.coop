@@ -57,18 +57,18 @@ export function VideoButton({
           onClick={() => setOpen(false)}
         >
           <div
-            className="w-full max-w-3xl rounded-whc-lg bg-white p-4 shadow-whc"
+            className="w-full max-w-3xl rounded-whc-lg bg-[var(--site-card-bg)] p-4 shadow-whc"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="mb-2 flex items-center justify-between">
-              <h4 className="m-0 font-bold text-primary-deep">
+              <h4 className="m-0 font-bold text-ink">
                 WebHosting.coop - Non-Profit Web Hosting
               </h4>
               <button
                 type="button"
                 aria-label="Close"
                 onClick={() => setOpen(false)}
-                className="cursor-pointer rounded p-1 text-xl text-primary-deep hover:bg-surface"
+                className="cursor-pointer rounded p-1 text-xl text-ink hover:bg-surface"
               >
                 <Icon name="remove" />
               </button>
