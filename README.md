@@ -7,8 +7,8 @@ same 15 routes, same visible copy, same images at the same paths.
 ## Stack
 
 Aligned across WebHosting.coop properties (this site, TownHall upgrade,
-blog): **Next.js 15.5.12, React 19.3.1, Tailwind CSS 4.1.18**
-(`@tailwindcss/postcss`), TypeScript 5.9.3, pnpm 9.15.4.
+blog): **Next.js 15.5.29, React 19.3.1, Tailwind CSS 4.1.18**
+(`@tailwindcss/postcss`), TypeScript 5.9.3, pnpm 12.29.0.
 
 - App Router + TypeScript, `output: "export"`, `trailingSlash: false`
   (routes export as `about-us.html` and are served extensionless at
