@@ -1,8 +1,13 @@
 # WebHosting.coop
 
-The WebHosting.coop main site as a static Next.js export. This branch
-(`NextJS`) replaces the legacy PHP site (branch `php`) page for page:
-same 15 routes, same visible copy, same images at the same paths.
+[![GitHub Pages](https://github.com/WebHostingCoopTeam/webhosting.coop/actions/workflows/pages.yml/badge.svg)](https://github.com/WebHostingCoopTeam/webhosting.coop/actions/workflows/pages.yml)
+[![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](LICENSE)
+
+The WebHosting.coop main site, live at
+[webhosting.coop](https://webhosting.coop), as a static Next.js export
+on the `php` branch (the default branch, kept under its legacy name).
+It replaced the legacy PHP site page for page: same 15 routes, same
+visible copy, same images at the same paths.
 
 ## Stack
 
@@ -20,7 +25,7 @@ blog): **Next.js 15.5.29, React 19.3.1, Tailwind CSS 4.1.18**
   theme chooser come from the shared `@webhostingcoop/whc-theme`
   package: CSS imported once in `src/app/globals.css`, chrome/provider
   wired in `src/app/layout.tsx` with the no-FOUC `themeInitScript`.
-  It is consumed from npm as `^0.1.1`. Six presets (brand light default,
+  It is consumed from npm as `^0.1.4`. Six presets (brand light default,
   WHC dark, parchment, solarized, OLED, copper ember); first visits
   follow `prefers-color-scheme`, picks persist in a
   `Domain=.webhosting.coop` cookie. The brand-light page background
@@ -97,3 +102,13 @@ Contact Us, Support, Privacy Policy, Report Abuse, and Terms of Service
 for Datacenters/Technology, Privacy Policy, Report Abuse, and Terms of
 Service; descriptions for Privacy Policy, Report Abuse, and Terms of
 Service.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Developer documentation for
+all WebHosting.coop properties is at
+[dev.webhosting.coop](https://dev.webhosting.coop).
+
+## License
+
+GPL-3.0-only. See [LICENSE](LICENSE).
