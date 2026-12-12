@@ -7,7 +7,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "Contact Us: We are available to assist you 24/7 via Live Chat, Phone, and Email.",
   "keywords": "contact us, contact, contact webhosting.coop",
   "description": "We are available 24/7 to assist you with any issues you may have. Please contact us via live chat for immediate assistance. Contact us today!",
-  "path": "/contact-us",
+  "path": "/contact-us/",
   "ogTitle": "Contact Us: We are available to assist you 24/7 via Live Chat, Phone, and Email.",
   "ogDescription": "We are available 24/7 to assist you with any issues you may have. Please contact us via live chat for immediate assistance. Contact us today!",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"

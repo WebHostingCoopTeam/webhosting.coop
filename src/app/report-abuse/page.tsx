@@ -6,7 +6,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "Report Abuse",
   "keywords": "report abuse, abuse, webhosting.coop",
   "description": "Report abuse involving a WebHosting.coop account or service: email contact@webhosting.coop or call 855.512.2667.",
-  "path": "/report-abuse",
+  "path": "/report-abuse/",
   "ogTitle": "Report Abuse",
   "ogDescription": "Report abuse involving a WebHosting.coop account or service.",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"

@@ -5,9 +5,10 @@
 
 The WebHosting.coop main site, live at
 [webhosting.coop](https://webhosting.coop), as a static Next.js export
-on the `php` branch (the default branch, kept under its legacy name).
-It replaced the legacy PHP site page for page: same 15 routes, same
-visible copy, same images at the same paths.
+deployed to GitHub Pages from the `php` branch (the default branch,
+kept under its legacy name). It replaced the legacy PHP site page for
+page: same 15 routes, same visible copy, same images at the same
+paths.
 
 ## Stack
 
@@ -15,9 +16,13 @@ Aligned across WebHosting.coop properties (this site, TownHall upgrade,
 blog): **Next.js 15.5.29, React 19.3.1, Tailwind CSS 4.1.18**
 (`@tailwindcss/postcss`), TypeScript 5.9.3, pnpm 12.29.0.
 
-- App Router + TypeScript, `output: "export"`, `trailingSlash: false`
-  (routes export as `about-us.html` and are served extensionless at
-  `/about-us`, matching the old PHP URLs).
+- App Router + TypeScript, `output: "export"`, `trailingSlash: true`
+  (routes export as `about-us/index.html` and are served at
+  `/about-us/`; `/about-us` 301s there on Pages, and legacy
+  `/about-us.php` forwards via the stub directories in `public/`).
+  `robots.txt`/`sitemap.xml` are Next metadata routes
+  (`src/app/robots.ts`, `sitemap.ts`); the 404 is branded
+  (`src/app/not-found.tsx`).
 - Tailwind v4 utilities are the styling system of record; bespoke section
   styling lives in `@layer components` in `src/app/globals.css`.
 - Design tokens (`--whc-*` CSS variables + Tailwind `@theme`), the
@@ -38,8 +43,9 @@ blog): **Next.js 15.5.29, React 19.3.1, Tailwind CSS 4.1.18**
   outside the unified nav ride the chrome `localNav` slots.
 - Raleway via `next/font/google`; icons are inline SVG (`Icon` component).
   No legacy JS/CSS frameworks, icon fonts, or analytics/social SDKs.
-- `public/.htaccess` ships Apache/cPanel rules: extensionless URLs and
-  301s from legacy `*.php` URLs to the clean URLs.
+- `public/.htaccess` ships Apache/cPanel parity rules (Pages ignores
+  it): 301s from legacy `*.php` URLs to the clean trailing-slash
+  URLs, a branded `ErrorDocument 404`, and security headers.
 
 ## Develop / build / verify
 

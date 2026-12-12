@@ -7,7 +7,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "Cloud Hosting: Host Your Website or App with Cloud Hosting from Webhosting.coop!",
   "keywords": "Cloud Hosting, App Hosting, Hosting, Cloud, App Development, Application, development",
   "description": "Experience the fastest and most redundant cloud hosting platform in the industry. Cloud Hosting plans starting as low as $10/month with membership.",
-  "path": "/cloud-hosting",
+  "path": "/cloud-hosting/",
   "ogTitle": "Cloud Hosting: Host Your Website or App with Cloud Hosting from Webhosting.coop!",
   "ogDescription": "Experience the fastest and most redundant cloud hosting platform in the industry. Cloud Hosting plans starting as low as $10/month with membership.",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"
@@ -643,7 +643,7 @@ export default function CloudHostingPage() {
                 WebHosting.coop operates one of the most efficient and redundant networks in the industry. We have partnered with a variety of datacenters in order to maintain multi-datacenter and multi-region network redundancy. The data centers are SAE 16 SAS 70 certified and are equipped with top-of-the-line data center technology.
               </p>
               <p>
-                <a href="/datacenters-technology" className="btn btn-inverted-ghost btn-a">
+                <a href="/datacenters-technology/" className="btn btn-inverted-ghost btn-a">
                   Learn More{' '}
                   <Icon name="chevron-right" />
                 </a>

@@ -1,11 +1,14 @@
 import type { NextConfig } from "next";
 
-// Static export for Apache/cPanel hosting. trailingSlash stays false so
-// routes export as extensionless-URL-friendly files (about-us.html) that
-// public/.htaccess serves at /about-us, matching the old PHP URLs.
+// Static export for GitHub Pages (production) / Apache. trailingSlash
+// is true so routes export as about-us/index.html: Pages serves
+// /about-us/ directly and 301s /about-us there, instead of 404ing
+// the trailing-slash form (the old extensionless export did).
+// Canonicals, internal links, and the legacy .php/alias stubs all
+// point at the slashed form; public/.htaccess mirrors it on Apache.
 const nextConfig: NextConfig = {
   output: "export",
-  trailingSlash: false,
+  trailingSlash: true,
   images: { unoptimized: true },
 };
 

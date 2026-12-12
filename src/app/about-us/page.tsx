@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "About WebHosting.coop Cooperative Association: Learn About WebHosting.coop, Our Team, Our Data centers, and Our History",
   "keywords": "WebHosting.coop Cooperative Association, Cooperative, Cooperative Association, WebHosting.coop, Web Hosting Cooperative, Web Hosting",
   "description": "Since 2013 we have delivered affordable, secure and reliable web hosting services to satisfied customers, from our headquarters in Austin, TX.",
-  "path": "/about-us",
+  "path": "/about-us/",
   "ogTitle": "About WebHosting.coop Cooperative Association: Learn About WebHosting.coop, Our Team, Our Data centers, and Our History",
   "ogDescription": "Since 2013 we have delivered affordable, secure and reliable web hosting services to satisfied customers, from our headquarters in Austin, TX.",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"
@@ -110,10 +110,10 @@ export default function AboutUsPage() {
                   <div className="card">
                     <div className="front">
                       <div className="cover">
-                        <img src="/images/about-us/test/art.jpg" />
+                        <img src="/images/about-us/test/art.jpg" alt="" />
                       </div>
                       <div className="user">
-                        <img className="img-circle" src="/images/about-us/test/brian.jpg" />
+                        <img className="img-circle" src="/images/about-us/test/brian.jpg" alt="Brian Modansky" />
                       </div>
                       <div className="content">
                         <div className="main">
@@ -131,9 +131,9 @@ export default function AboutUsPage() {
                     </div>
                     <div className="back">
                       <div className="header">
-                        <h5 className="motto">
+                        <p className="motto">
                           "To be or not to be, this is my awesome motto!"
-                        </h5>
+                        </p>
                       </div>
                       <div className="content">
                         <div className="main">
@@ -148,19 +148,6 @@ export default function AboutUsPage() {
                           </p>
                         </div>
                       </div>
-                      <div className="footer">
-                        <div className="social-links text-center">
-                          <a href="https://creative-tim.com" className="facebook">
-                            <Icon name="facebook" />
-                          </a>
-                          <a href="https://creative-tim.com" className="google">
-                            <Icon name="google-plus" />
-                          </a>
-                          <a href="https://creative-tim.com" className="twitter">
-                            <Icon name="twitter" />
-                          </a>
-                        </div>
-                      </div>
                     </div>
                   </div>
                 </div>
@@ -170,10 +157,10 @@ export default function AboutUsPage() {
                   <div className="card">
                     <div className="front">
                       <div className="cover">
-                        <img src="/images/about-us/test/servers3.jpg" />
+                        <img src="/images/about-us/test/servers3.jpg" alt="" />
                       </div>
                       <div className="user">
-                        <img className="img-circle" src="/images/about-us/test/rotating_card_profile2.png" />
+                        <img className="img-circle" src="/images/about-us/test/rotating_card_profile2.png" alt="John Van Lowe" />
                       </div>
                       <div className="content">
                         <div className="main">
@@ -191,9 +178,9 @@ export default function AboutUsPage() {
                     </div>
                     <div className="back">
                       <div className="header">
-                        <h5 className="motto">
+                        <p className="motto">
                           "To be or not to be, this is my awesome motto!"
-                        </h5>
+                        </p>
                       </div>
                       <div className="content">
                         <div className="main">
@@ -208,19 +195,6 @@ export default function AboutUsPage() {
                           </p>
                         </div>
                       </div>
-                      <div className="footer">
-                        <div className="social-links text-center">
-                          <a href="https://creative-tim.com" className="facebook">
-                            <Icon name="facebook" />
-                          </a>
-                          <a href="https://creative-tim.com" className="google">
-                            <Icon name="google-plus" />
-                          </a>
-                          <a href="https://creative-tim.com" className="twitter">
-                            <Icon name="twitter" />
-                          </a>
-                        </div>
-                      </div>
                     </div>
                   </div>
                 </div>
@@ -230,10 +204,10 @@ export default function AboutUsPage() {
                   <div className="card">
                     <div className="front">
                       <div className="cover">
-                        <img src="/images/about-us/test/code.jpg" />
+                        <img src="/images/about-us/test/code.jpg" alt="" />
                       </div>
                       <div className="user">
-                        <img className="img-circle" src="/images/about-us/test/josh.jpg" />
+                        <img className="img-circle" src="/images/about-us/test/josh.jpg" alt="Josh Cox" />
                       </div>
                       <div className="content">
                         <div className="main">
@@ -251,9 +225,9 @@ export default function AboutUsPage() {
                     </div>
                     <div className="back">
                       <div className="header">
-                        <h5 className="motto">
+                        <p className="motto">
                           "To be or not to be, this is my awesome motto!"
-                        </h5>
+                        </p>
                       </div>
                       <div className="content">
                         <div className="main">
@@ -266,19 +240,6 @@ export default function AboutUsPage() {
                           <p className="text-center">
                             Josh is responsible for WebHosting.coop's technology and development.
                           </p>
-                        </div>
-                      </div>
-                      <div className="footer">
-                        <div className="social-links text-center">
-                          <a href="https://creative-tim.com" className="facebook">
-                            <Icon name="facebook" />
-                          </a>
-                          <a href="https://creative-tim.com" className="google">
-                            <Icon name="google-plus" />
-                          </a>
-                          <a href="https://creative-tim.com" className="twitter">
-                            <Icon name="twitter" />
-                          </a>
                         </div>
                       </div>
                     </div>

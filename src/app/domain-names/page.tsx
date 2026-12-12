@@ -6,7 +6,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "Domain Names: Get Your Domain Name for Only $15/year with WebHosting.coop!",
   "keywords": "domain names, domains, domain name registration, domain name transfer, registration, transfer",
   "description": "Search for your perfect domain name and get your website online today! Domain names starting at $15/year!",
-  "path": "/domain-names",
+  "path": "/domain-names/",
   "ogTitle": "Domain Names: Get Your Domain Name for Only $15/year with WebHosting.coop!",
   "ogDescription": "Search for your perfect domain name and get your website online today! Domain names starting at $15/year!",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"
@@ -193,7 +193,7 @@ export default function DomainNamesPage() {
                   </a>
                 </li>
                 <li>
-                  <a href="/support" title="">
+                  <a href="/support/" title="">
                     Support
                   </a>
                 </li>

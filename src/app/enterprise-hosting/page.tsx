@@ -7,7 +7,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "Enterprise Hosting: Cluster Your Cloud and Dedicated Hosting Environments With Enterprise Hosting from WebHosting.coop!",
   "keywords": "Enterprise Hosting, Cloud Hosting, Dedicated Servers, Dedicated Hosting, Hosting, Bare Metal, Dedicated, Load Balancers, Firewalls",
   "description": "Get Enterprise hosting today and build your dream network. Cluster your dedicated hosting, cloud hosting, load balancers, and hardware firewalls, all under 1 plan!",
-  "path": "/enterprise-hosting",
+  "path": "/enterprise-hosting/",
   "ogTitle": "Enterprise Hosting: Cluster Your Cloud and Dedicated Hosting Environments With Enterprise Hosting from WebHosting.coop!",
   "ogDescription": "Get Enterprise hosting today and build your dream network. Cluster your dedicated hosting, cloud hosting, load balancers, and hardware firewalls, all under 1 plan!",
   "ogImage": "https://webhosting.coop/images/dedicated-hosting/dedicated-banner3.jpg"
@@ -540,7 +540,7 @@ export default function EnterpriseHostingPage() {
                 WebHosting.coop believes in forming the most effeciant and redundant network available. We have partnered with a variety of datacenters in order to maintain multi-datacenter and multi-vendor network redundancy. The majority of our data centers are SAE 16 SAS 70 certified and are equipped with top-of-the-line network technology.
               </p>
               <p>
-                <a href="/datacenters-technology" className="btn btn-inverted-ghost btn-a">
+                <a href="/datacenters-technology/" className="btn btn-inverted-ghost btn-a">
                   Learn More{' '}
                   <Icon name="chevron-right" />
                 </a>

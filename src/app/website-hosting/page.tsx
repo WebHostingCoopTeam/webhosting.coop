@@ -8,7 +8,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "Website Hosting: Get Your Website Online Today with Website Hosting from WebHosting.coop!",
   "keywords": "web hosting, hosting, webhosting, website hosting, cooperative association, website, domain name, .coop",
   "description": "Host your website with one of the fastest and most redundant website hosting providers in the US. Get premium website hosting with 24/7/365 customer support, 99.99% uptime, and a risk-free money-back guarantee.",
-  "path": "/website-hosting",
+  "path": "/website-hosting/",
   "ogTitle": "Website Hosting: Get Your Website Online Today with Website Hosting from WebHosting.coop!",
   "ogDescription": "Host your website with one of the fastest and most redundant website hosting providers in the US. Get premium website hosting with 24/7/365 customer support, 99.99% uptime, and a risk-free money-back guarantee.",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"
@@ -629,7 +629,7 @@ export default function WebsiteHostingPage() {
                 WebHosting.coop operates one of the most efficient and redundant networks in the industry. We have partnered with a variety of datacenters in order to maintain multi-datacenter and multi-region network redundancy. The data centers are SAE 16 SAS 70 certified and are equipped with top-of-the-line data center technology.
               </p>
               <p>
-                <a href="/datacenters-technology" className="btn btn-inverted-ghost btn-a">
+                <a href="/datacenters-technology/" className="btn btn-inverted-ghost btn-a">
                   Learn More{' '}
                   <Icon name="chevron-right" />
                 </a>

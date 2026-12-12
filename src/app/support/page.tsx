@@ -7,7 +7,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "Web Hosting Technical Support: Get Live 24/7 Technical Support for Your Web Hosting Account from WebHosting.coop",
   "keywords": "Technical Support, Support, Live Chat, Phone, Email",
   "description": "Receive industry leading web hosting technical support via live chat, phone, and email around the clock.",
-  "path": "/support",
+  "path": "/support/",
   "ogTitle": "Web Hosting Technical Support: Get Live 24/7 Technical Support for Your Web Hosting Account from WebHosting.coop",
   "ogDescription": "Receive industry leading web hosting technical support via live chat, phone, and email around the clock.",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"

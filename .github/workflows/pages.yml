@@ -1,17 +1,22 @@
 # GitHub Pages production deploy (webhosting.coop).
 # Modeled on WebHostingCoopTeam/blog's pages.yml, adapted to pnpm.
-# The static export is already Pages-shaped: output "export",
-# trailingSlash false (about-us.html, served extensionless at
-# /about-us), images unoptimized, no basePath (custom domain root).
-# The webhosting.coop custom domain is configured in the repo's
-# Pages settings (no CNAME file in the artifact);
-# public/.htaccess rides along for Apache/cPanel parity and is
-# ignored by Pages.
+# The static export is Pages-shaped: output "export",
+# trailingSlash true (about-us/index.html, served at /about-us/
+# with /about-us 301ing there), images unoptimized, no basePath
+# (custom domain root). The webhosting.coop custom domain is
+# configured in the repo's Pages settings (no CNAME file in the
+# artifact); public/.htaccess rides along for Apache/cPanel parity
+# and is ignored by Pages.
+# Actions are pinned to commit SHAs (tag in the trailing comment);
+# only the php branch deploys production.
 name: GitHub Pages
 
 "on":
   push:
     branches: [php]
+  # PR build+verify lives in ci.yml; this workflow only deploys,
+  # and the deploy job is gated to the php ref below so a manual
+  # dispatch from another branch cannot deploy production.
   workflow_dispatch:
 
 permissions:
@@ -54,6 +59,7 @@ jobs:
           path: ./out
 
   deploy:
+    if: github.ref == 'refs/heads/php'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
