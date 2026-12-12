@@ -20,8 +20,7 @@ blog): **Next.js 15.5.12, React 19.3.1, Tailwind CSS 4.1.18**
   theme chooser come from the shared `@webhostingcoop/whc-theme`
   package: CSS imported once in `src/app/globals.css`, chrome/provider
   wired in `src/app/layout.tsx` with the no-FOUC `themeInitScript`.
-  It is pinned to a git commit until published; switch the dependency
-  to `^0.1.0` once it is on npm. Six presets (brand light default,
+  It is consumed from npm as `^0.1.1`. Six presets (brand light default,
   WHC dark, parchment, solarized, OLED, copper ember); first visits
   follow `prefers-color-scheme`, picks persist in a
   `Domain=.webhosting.coop` cookie. The brand-light page background

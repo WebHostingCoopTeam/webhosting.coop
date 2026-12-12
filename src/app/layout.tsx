@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 /*
  * Cross-site chrome (TopBar/Header/Footer + theme chooser) comes from
- * @webhostingcoop/whc-theme, pinned to a git commit until published.
+ * @webhostingcoop/whc-theme (^0.1.1, published on npm).
  * The unified nav covers Hosting (/hosting -> /website-hosting alias
  * stub), Membership, About (/about -> /about-us), and Contact
  * (/contact -> /contact-us), plus Townhall/Blog, the dashboard login,

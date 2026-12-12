@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@webhostingcoop/whc-theme": "github:WebHostingCoopTeam/whc-theme#d08fbbd10d1ceaf44f7ad7a2f10998e52d1ad329",
+    "@webhostingcoop/whc-theme": "^0.1.1",
     "next": "15.5.12",
     "react": "19.3.1",
     "react-dom": "19.3.1"
