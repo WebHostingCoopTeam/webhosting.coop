@@ -136,7 +136,7 @@ export function VideoButton({
 
 export function YouTubeEmbed({ videoId }: { videoId: string }) {
   return (
-    <div className="mt-4 aspect-video w-full">
+    <div className="mx-auto mt-10 aspect-video w-full max-w-3xl">
       <iframe
         className="h-full w-full border border-body shadow-whc"
         src={`https://www.youtube.com/embed/${videoId}`}

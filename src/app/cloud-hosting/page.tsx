@@ -632,7 +632,7 @@ export default function CloudHostingPage() {
         <div className="mx-auto w-full max-w-6xl px-4">
           <div className="-mx-3 flex flex-wrap">
             <div className="lg:w-6/12 md:w-6/12 sm:w-full w-full datacenter px-3">
-              <img src="/images/dedicated-hosting/dc2.png" style={{ width: "100%" }} alt="" />
+              <img src="/images/dedicated-hosting/dc2.svg" className="network-map" alt="Map of current datacenters in Phoenix, AZ, Dallas, TX, and Ashburn, VA, with potential new datacenter locations" />
               <YouTubeEmbed videoId="YUddTrEyuXk" />
             </div>
             <div className="lg:w-6/12 why-text px-3">

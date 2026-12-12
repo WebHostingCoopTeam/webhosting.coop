@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/site";
 import Icon from "@/components/Icon";
+import ToolIcon from "@/components/ToolIcons";
 import { YouTubeEmbed } from "@/components/VideoModal";
 
 export const metadata: Metadata = pageMetadata({
@@ -470,7 +471,7 @@ export default function WebsiteHostingPage() {
           <div className="-mx-3 flex flex-wrap server-addons">
             <div className="lg:w-2/12 md:w-2/12 sm:w-4/12 w-6/12 px-3">
               <p>
-                <img src="/images/dedicated-hosting/control-panel.svg" alt="" />
+                <ToolIcon name="websites" />
               </p>
               <h4>
                 Websites
@@ -478,7 +479,7 @@ export default function WebsiteHostingPage() {
             </div>
             <div className="lg:w-2/12 md:w-2/12 sm:w-4/12 w-6/12 px-3">
               <p>
-                <img src="/images/dedicated-hosting/backups.svg" alt="" />
+                <ToolIcon name="blogs" />
               </p>
               <h4>
                 Blogs
@@ -486,7 +487,7 @@ export default function WebsiteHostingPage() {
             </div>
             <div className="lg:w-2/12 md:w-2/12 sm:w-4/12 w-6/12 px-3">
               <p>
-                <img src="/images/dedicated-hosting/storage.svg" alt="" />
+                <ToolIcon name="carts" />
               </p>
               <h4>
                 Shopping Carts
@@ -494,7 +495,7 @@ export default function WebsiteHostingPage() {
             </div>
             <div className="lg:w-2/12 md:w-2/12 sm:w-4/12 w-6/12 px-3">
               <p>
-                <img src="/images/dedicated-hosting/load-balancer.svg" alt="" />
+                <ToolIcon name="forums" />
               </p>
               <h4>
                 Forums
@@ -502,7 +503,7 @@ export default function WebsiteHostingPage() {
             </div>
             <div className="lg:w-2/12 md:w-2/12 sm:w-4/12 w-6/12 px-3">
               <p>
-                <img src="/images/dedicated-hosting/load-balancer.svg" alt="" />
+                <ToolIcon name="social" />
               </p>
               <h4>
                 Social Networks
@@ -510,7 +511,7 @@ export default function WebsiteHostingPage() {
             </div>
             <div className="lg:w-2/12 md:w-2/12 sm:w-4/12 w-6/12 px-3">
               <p>
-                <img src="/images/dedicated-hosting/cdn.svg" alt="" />
+                <ToolIcon name="wikis" />
               </p>
               <h4>
                 Wikis
@@ -618,8 +619,7 @@ export default function WebsiteHostingPage() {
         <div className="mx-auto w-full max-w-6xl px-4">
           <div className="-mx-3 flex flex-wrap">
             <div className="lg:w-6/12 md:w-6/12 sm:w-full w-full datacenter px-3">
-              <img src="/images/dedicated-hosting/dc2.png" style={{ width: "100%" }} alt="" />
-              <YouTubeEmbed videoId="YUddTrEyuXk" />
+<img src="/images/dedicated-hosting/dc2.svg" className="network-map" alt="Map of current datacenters in Phoenix, AZ, Dallas, TX, and Ashburn, VA, with potential new datacenter locations" />
             </div>
             <div className="lg:w-6/12 why-text px-3">
               <h3>
@@ -636,6 +636,7 @@ export default function WebsiteHostingPage() {
               </p>
             </div>
           </div>
+          <YouTubeEmbed videoId="YUddTrEyuXk" />
         </div>
       </section>
       <section id="support" className="section py-[50px]">

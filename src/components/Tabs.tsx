@@ -38,8 +38,8 @@ export default function Tabs({
               onClick={() => setActive(i)}
               className={
                 active === i
-                  ? "w-full cursor-pointer border-l-4 border-primary bg-surface px-4 py-3 text-left font-bold text-primary"
-                  : "w-full cursor-pointer border-l-4 border-transparent px-4 py-3 text-left font-bold text-ink hover:bg-surface hover:text-primary"
+                  ? "w-full cursor-pointer border-l-4 border-primary bg-surface px-4 py-3 text-left text-sm font-bold uppercase tracking-wider text-primary"
+                  : "w-full cursor-pointer border-l-4 border-transparent px-4 py-3 text-left text-sm font-bold uppercase tracking-wider text-ink hover:bg-surface hover:text-primary"
               }
             >
               {label}

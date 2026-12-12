@@ -41,6 +41,11 @@ const HEADER_LOCAL_NAV: [string, string][] = [
   ["/cloud-hosting", "Cloud Hosting"],
   ["/dedicated-hosting", "Dedicated Hosting"],
   ["/enterprise-hosting", "Enterprise Hosting"],
+];
+
+/* Legacy COMPANY grouping: About/Contact (unified nav) plus these
+   render in the header's Company dropdown. */
+const HEADER_COMPANY_NAV: [string, string][] = [
   ["/about-coop", "About .COOP"],
   ["/datacenters-technology", "Technology"],
 ];
@@ -87,6 +92,15 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 ))}
               </>
             }
+            companyNav={
+              <>
+                {HEADER_COMPANY_NAV.map(([href, label]) => (
+                  <Link key={href} href={href}>
+                    {label}
+                  </Link>
+                ))}
+              </>
+            }
           />
           <main>{children}</main>
           <Footer
@@ -114,36 +128,39 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               </>
             }
             copyright={
-              <span className="[&_a]:text-primary-100 [&_a:hover]:text-accent-light">
-                Copyright © {year}{" "}
-                <Link href="/" title="WebHosting.coop Internet Cooperative">
-                  WebHosting.coop Internet Cooperative
-                </Link>
-                {" · "}
-                <Link href="/privacy-policy">Privacy Policy</Link>
-                {" · "}
-                <Link href="/terms-of-service">TOS</Link>
-                {" · "}
-                <em>
+              <>
+                <span>
+                  Copyright © {year}{" "}
+                  <Link href="/" title="WebHosting.coop Internet Cooperative">
+                    WebHosting.coop Internet Cooperative
+                  </Link>
+                </span>
+                <span className="whc-footer-legal-links">
+                  <Link href="/privacy-policy">Privacy Policy</Link>
+                  {" · "}
+                  <Link href="/terms-of-service">TOS</Link>
+                  {" · "}
+                  <em>
+                    <a
+                      href="http://www.freepik.com"
+                      target="_blank"
+                      rel="noreferrer"
+                      title="Good People! <3"
+                    >
+                      Freepik.com
+                    </a>
+                  </em>
+                  {" · "}
                   <a
-                    href="http://www.freepik.com"
+                    href="https://en.wikipedia.org/wiki/Pay_it_forward"
                     target="_blank"
                     rel="noreferrer"
-                    title="Good People! <3"
+                    title="Pay it Forward"
                   >
-                    Freepik.com
+                    π
                   </a>
-                </em>
-                {" · "}
-                <a
-                  href="https://en.wikipedia.org/wiki/Pay_it_forward"
-                  target="_blank"
-                  rel="noreferrer"
-                  title="Pay it Forward"
-                >
-                  π
-                </a>
-              </span>
+                </span>
+              </>
             }
           />
         </ThemeProvider>
