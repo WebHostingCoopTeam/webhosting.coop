@@ -18,8 +18,8 @@ blog): **Next.js 15.5.29, React 19.3.1, Tailwind CSS 4.1.18**
 
 - App Router + TypeScript, `output: "export"`, `trailingSlash: true`
   (routes export as `about-us/index.html` and are served at
-  `/about-us/`; `/about-us` 301s there on Pages, and legacy
-  `/about-us.php` forwards via the stub directories in `public/`).
+  `/about-us/`; `/about-us` 301s there on Pages. Legacy `.php`
+  URLs no longer exist and return the branded 404).
   `robots.txt`/`sitemap.xml` are Next metadata routes
   (`src/app/robots.ts`, `sitemap.ts`); the 404 is branded
   (`src/app/not-found.tsx`).
