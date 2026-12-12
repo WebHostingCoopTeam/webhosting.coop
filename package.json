@@ -5,6 +5,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
+  "description": "The main site for WebHosting.coop (static Next.js export)",
   "devDependencies": {
     "@tailwindcss/postcss": "4.1.18",
     "@types/node": "24.19.5",
@@ -14,9 +15,18 @@
     "tailwindcss": "4.1.18",
     "typescript": "5.9.3"
   },
+  "engines": {
+    "node": ">=20"
+  },
+  "homepage": "https://webhosting.coop/",
+  "license": "GPL-3.0-only",
   "name": "webhosting-coop",
   "packageManager": "pnpm@12.29.0",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WebHostingCoopTeam/webhosting.coop"
+  },
   "scripts": {
     "build": "next build",
     "dev": "next dev",
