@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "@webhostingcoop/whc-theme": "github:WebHostingCoopTeam/whc-theme#52f65aeeb0dae2457ad9cef13cf5362739470889",
+    "next": "15.5.12",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.18",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "postcss": "8.5.35",
+    "tailwindcss": "4.1.18",
+    "typescript": "5.9.3"
+  },
+  "name": "webhosting-coop",
+  "packageManager": "pnpm@9.15.4",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "verify": "node scripts/verify.mjs"
+  },
+  "version": "1.0.0"
+}

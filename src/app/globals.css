@@ -1,0 +1,253 @@
+/*
+ * Tailwind v4 entry: the shared @webhostingcoop/whc-theme package imports
+ * Tailwind itself plus the --whc-* tokens and @theme mapping. Pinned to a
+ * git commit until the package is published (then switch to ^0.1.0).
+ */
+@import "@webhostingcoop/whc-theme/tailwind-v4.css";
+
+@layer base {
+  body {
+    font-family: var(--whc-font-sans);
+    color: var(--whc-text);
+    /* Legacy page background is white; the theme's --whc-bg is a warm
+       off-white (#f8f7f4) from the blog, so keep white here. */
+    background: #ffffff;
+    line-height: 1.6;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--whc-ink);
+    line-height: 1.2;
+    margin: 0.6em 0 0.4em;
+  }
+  h1 { font-size: 2.6rem; font-weight: 800; }
+  h2 { font-size: 2rem; font-weight: 700; }
+  h3 { font-size: 1.6rem; font-weight: 700; }
+  h4 { font-size: 1.25rem; font-weight: 700; }
+  h5 { font-size: 1.1rem; font-weight: 700; }
+  p { margin: 0.6em 0; }
+  a { color: var(--whc-primary); }
+  img { max-width: 100%; height: auto; }
+  ul { margin: 0.6em 0; padding-left: 1.4em; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { padding: 0.5rem 0.75rem; text-align: left; }
+  blockquote { margin: 1em 0; font-size: 1.15rem; }
+  button { font-family: inherit; }
+}
+
+@layer components {
+  .section { position: relative; }
+  .section h2 { text-align: center; }
+  .main-title { text-align: center; }
+  .main-title p { padding-bottom: 20px; }
+  .top-bg {
+    background: url("/images/template/blue-bg2.png") no-repeat center / cover;
+    height: 120px;
+    margin-bottom: -120px;
+    opacity: 0.35;
+    pointer-events: none;
+  }
+  .mainbg, #website-banner, #dedicated-banner, #cloud-banner {
+    background: linear-gradient(rgb(0 60 90 / 0.55), rgb(0 60 90 / 0.55)),
+      url("/images/dedicated-hosting/dedicated-banner3.jpg") no-repeat center / cover;
+    color: #fff;
+    padding: 90px 0;
+    text-align: center;
+  }
+  #enterprise-banner {
+    background: linear-gradient(rgb(0 60 90 / 0.55), rgb(0 60 90 / 0.55)),
+      url("/images/enterprise-hosting/enterprisebg.jpg") no-repeat center / cover;
+    color: #fff;
+    padding: 90px 0;
+  }
+  .mainbg h1, .mainbg h2, #website-banner h1, #dedicated-banner h1,
+  #cloud-banner h1, #enterprise-banner h1 { color: #fff; }
+  .banner-txt { color: #fff; padding: 40px 0; text-shadow: 2px 2px rgb(0 0 0 / 0.6); text-align: left; }
+  .banner-txt h1 { font-weight: 800; font-size: 2.6rem; }
+  .banner-txt p { font-size: 1.4rem; font-style: italic; }
+  .banner-txt ul { list-style: none; padding: 0; }
+  .banner-txt ul li { font-size: 1.2rem; padding: 2px 0; }
+  .bluebg {
+    background: linear-gradient(var(--whc-primary-dark), var(--whc-primary));
+    color: #fff;
+  }
+  .bluebg h2, .bluebg h3, .bluebg h4, .bluebg a { color: #fff; }
+  .greybg { background: var(--whc-surface); }
+  .video-btn { background: none; border: 0; cursor: pointer; padding: 0; }
+  .video-btn img { width: 90px; }
+
+  /* Buttons (legacy btn-* names, token colours). */
+  .btn {
+    display: inline-block;
+    padding: 0.55rem 1.4rem;
+    border: 1px solid transparent;
+    border-radius: var(--whc-radius);
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    background: var(--whc-surface);
+    color: var(--whc-primary-deep);
+  }
+  .btn:hover { filter: brightness(1.07); }
+  .btn-contrast, .btn.search {
+    background: var(--whc-accent);
+    color: var(--whc-primary-deep);
+  }
+  .btn.transfer { background: var(--whc-primary); color: #fff; border-radius: 0; }
+  .btn.search { border-radius: 0 var(--whc-radius) var(--whc-radius) 0; }
+  .btn-ghost {
+    background: transparent;
+    border-color: var(--whc-primary);
+    color: var(--whc-primary);
+  }
+  .btn-ghost:hover { background: var(--whc-primary); color: #fff; }
+  .btn-inverted-ghost { background: transparent; border-color: #fff; color: #fff; }
+  .btn-order { padding: 0.8rem 2rem; font-size: 1.3rem; }
+  .btn-a { padding: 0.7rem 1.6rem; font-size: 1.15rem; }
+  .btn-e { padding: 0.45rem 1.1rem; }
+  .btn-lg, .btn-large { padding: 0.8rem 2rem; font-size: 1.2rem; }
+  .btn-top { padding: 0.15rem 0.8rem; }
+  .rounded { border-radius: 999px; }
+
+  .form-control {
+    display: block;
+    width: 100%;
+    padding: 0.65rem 0.9rem;
+    margin-bottom: 0.9rem;
+    border: 1px solid var(--whc-border);
+    border-radius: var(--whc-radius);
+    font: inherit;
+    background: #fff;
+  }
+  .main-input { margin-bottom: 0; border-radius: var(--whc-radius) 0 0 var(--whc-radius); }
+  .domainform { margin: 1rem 0; }
+
+  /* In-page sub navigation (legacy #page-nav2). */
+  #page-nav2 {
+    position: sticky; top: 0; z-index: 30;
+    background: rgb(255 255 255 / 0.96);
+    border-bottom: 1px solid var(--whc-border);
+  }
+  .page-nav ul {
+    display: flex; flex-wrap: wrap; gap: 0 1.5rem;
+    list-style: none; margin: 0; padding: 0;
+  }
+  .page-nav a {
+    display: block; padding: 0.75rem 0; font-weight: 700;
+    color: var(--whc-primary-deep); text-decoration: none;
+  }
+  .page-nav a:hover { color: var(--whc-primary); }
+
+  /* Pricing / feature rows. */
+  .price { font-size: 2.6rem; font-weight: 900; color: var(--whc-primary-deep); }
+  .mo { font-size: 1rem; font-weight: 400; color: var(--whc-muted); }
+  .membership { color: var(--whc-muted); font-size: 0.95rem; }
+  .line, .line-color, .line-color1, .line-color2, .line-color3 {
+    border-top: 1px solid var(--whc-border);
+    padding: 0.6rem 0;
+  }
+  .price-table { border: 1px solid var(--whc-border); box-shadow: var(--whc-shadow); }
+  .table-striped tbody tr:nth-child(odd) { background: var(--whc-surface); }
+  .feat-img { text-align: center; }
+  .feat-img img, .help-icons img { max-height: 72px; width: auto; }
+  .feat-txt h4 { margin-top: 0; }
+  .subfeatures, .server-features, .three-features { padding: 1rem 0; }
+  .mid-sec, .mid-sec2, .why-text, .subreasons { padding: 0.5rem 0; }
+  .inc-benefits-title { text-align: center; font-weight: 700; }
+  .help-icons { text-align: center; padding: 0.75rem 0; }
+  .supportguy { text-align: center; }
+  .supportguy img { max-height: 320px; width: auto; }
+  .datacenter img { border-radius: var(--whc-radius-lg); }
+  .tld-col { padding: 0 0.35rem; margin-bottom: 0.7rem; }
+  .tld-box {
+    background: #fff; color: var(--whc-text); text-align: center;
+    border: 1px solid var(--whc-border); border-radius: var(--whc-radius);
+    overflow: hidden;
+  }
+  .tld { font-weight: 700; background: var(--whc-surface); padding: 0.3rem 0; }
+  .tld-price { padding: 0.3rem 0; color: var(--whc-primary); font-weight: 700; }
+  .domain-title { text-align: center; color: #fff; }
+  .domain-title h1, .domain-title h2 { color: #fff; }
+  #domain-names {
+    background: linear-gradient(135deg, var(--whc-primary-deep), var(--whc-primary));
+    color: #fff;
+  }
+  #tld-bottom { background: var(--whc-surface); }
+  .domain-prices2, .domain-tlds { margin-top: 1rem; }
+
+  /* Contact page. */
+  .contact-row { display: flex; gap: 1rem; padding: 1rem 0; }
+  .contact-icon img { width: 56px; height: 56px; }
+  .contact-txt h4 { margin-top: 0; }
+  .contact-col { padding-top: 0.5rem; }
+
+  /* Team cards (about-us). */
+  .card-container { perspective: 800px; margin-bottom: 1.5rem; }
+  .card {
+    border: 1px solid var(--whc-border); border-radius: var(--whc-radius-lg);
+    padding: 1.25rem; text-align: center; background: #fff;
+    box-shadow: var(--whc-shadow); height: 100%;
+  }
+  .card-img img, .img-circle { border-radius: 50%; }
+  .card .profession, .card .motto { color: var(--whc-muted); }
+  .card .name { font-weight: 800; color: var(--whc-primary-deep); }
+  .social-links { list-style: none; padding: 0; }
+  .social-links li { display: inline-block; margin: 0 0.4rem; }
+
+  /* Timeline (about-us history). */
+  .timeline { list-style: none; padding: 1rem 0; position: relative; }
+  .timeline::before {
+    content: ""; position: absolute; top: 0; bottom: 0; left: 24px;
+    width: 3px; background: var(--whc-primary-200);
+  }
+  .timeline > li { position: relative; padding: 0 0 1.5rem 64px; }
+  .timeline-badge {
+    position: absolute; left: 6px; top: 0; width: 40px; height: 40px;
+    border-radius: 50%; background: var(--whc-primary); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .timeline-badge.success { background: var(--whc-accent); color: var(--whc-primary-deep); }
+  .timeline-badge.warning { background: var(--whc-accent-600); }
+  .timeline-badge.danger { background: #b3261e; }
+  .timeline-badge.info { background: var(--whc-primary-light); }
+  .timeline-panel {
+    border: 1px solid var(--whc-border); border-radius: var(--whc-radius-lg);
+    padding: 1rem 1.25rem; background: #fff;
+  }
+  .timeline-title { margin-top: 0; }
+  .text-muted { color: var(--whc-muted); }
+
+  .index-logos { text-align: center; padding: 1.5rem 0; }
+  .index-logos img { height: 42px; width: auto; margin: 0 1rem; }
+  .logo-google { content: url("/images/home-page/logo-google.png"); }
+  .logo-intel { content: url("/images/home-page/logo-intel.png"); }
+  .logo-cisco { content: url("/images/home-page/logo-cisco.png"); }
+  .logo-cpanel { content: url("/images/home-page/logo-cpanel.png"); }
+  .logo-odin { content: url("/images/home-page/logo-odin.png"); }
+  .logo-microsoft { content: url("/images/home-page/logo-microsoft.png"); }
+  .logo-openstack { content: url("/images/home-page/logo-openstack.png"); }
+  .author { color: var(--whc-muted); }
+  .reasons, .reason-img { text-align: center; }
+  .show { text-align: center; padding: 1rem 0.75rem; }
+  .show img { max-height: 110px; width: auto; }
+  .sec { padding: 0.5rem 0; }
+  .scale, .cover, .front, .back, .header, .content, .footer, .user,
+  .featured-products, .photo-gallery, .hosting-tools2, .website-features,
+  .websitebannerimg, .bannerimg, .cloudimg, .maincoop, .maindatacenter,
+  .mainservers, .menuserver, .about-servers, .address, .developers,
+  .hardware, .provisions, .redundancy, .region, .security, .servers,
+  .speed, .ssd, .left-server, .right-server, .center-server, .feat-server,
+  .feat-server2, .root, .f, .facebook, .twitter, .google, .demo, .default,
+  .info, .table-col-1, .table-col-2, .table-col-3, .table-col-4,
+  .v-margin-sm, .col-lg-pull-5, .col-lg-pull-7, .col-lg-push-5,
+  .col-lg-push-7, .col-md-pull, .col-md-pull-5, .col-md-pull-7,
+  .col-md-push-5, .col-md-push-7 {
+    /* Legacy semantic hooks kept for parity; layout comes from utilities. */
+  }
+  @media (min-width: 1024px) {
+    .col-lg-push-5 { order: 2; }
+    .col-lg-pull-7 { order: 1; }
+    .col-lg-push-7 { order: 2; }
+    .col-lg-pull-5 { order: 1; }
+  }
+}
