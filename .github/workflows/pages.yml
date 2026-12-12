@@ -14,6 +14,9 @@ name: GitHub Pages
 "on":
   push:
     branches: [php]
+  # PR build+verify lives in ci.yml; this workflow only deploys,
+  # and the deploy job is gated to the php ref below so a manual
+  # dispatch from another branch cannot deploy production.
   workflow_dispatch:
 
 permissions:
@@ -56,6 +59,7 @@ jobs:
           path: ./out
 
   deploy:
+    if: github.ref == 'refs/heads/php'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
