@@ -8,14 +8,14 @@
 # artifact); public/.htaccess rides along for Apache/cPanel parity
 # and is ignored by Pages.
 # Actions are pinned to commit SHAs (tag in the trailing comment);
-# only the php branch deploys production.
+# only the main branch deploys production.
 name: GitHub Pages
 
 "on":
   push:
-    branches: [php]
+    branches: [main]
   # PR build+verify lives in ci.yml; this workflow only deploys,
-  # and the deploy job is gated to the php ref below so a manual
+  # and the deploy job is gated to the main ref below so a manual
   # dispatch from another branch cannot deploy production.
   workflow_dispatch:
 
@@ -59,7 +59,7 @@ jobs:
           path: ./out
 
   deploy:
-    if: github.ref == 'refs/heads/php'
+    if: github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

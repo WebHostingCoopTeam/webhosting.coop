@@ -5,8 +5,8 @@
 
 The WebHosting.coop main site, live at
 [webhosting.coop](https://webhosting.coop), as a static Next.js export
-deployed to GitHub Pages from the `php` branch (the default branch,
-kept under its legacy name). It replaced the legacy PHP site page for
+deployed to GitHub Pages from the `main` branch (the default branch).
+It replaced the legacy PHP site page for
 page: same 15 routes, same visible copy, same images at the same
 paths.
 
@@ -54,7 +54,7 @@ pnpm install
 pnpm dev          # local dev server
 pnpm build        # static export into out/
 pnpm verify       # routes + internal link/anchor + banned-string checks
-python3 scripts/parity.py out php   # visible-text parity vs the PHP branch
+python3 scripts/parity.py out <legacy-php-checkout>   # visible-text parity vs the old PHP site
 ```
 
 Deploy by publishing the contents of `out/` to the web root.
