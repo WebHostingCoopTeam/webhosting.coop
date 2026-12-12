@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Unified-nav alias stub. The whc-theme chrome links Hosting/About/
+     Contact at /hosting, /about, /contact; this site's canonical routes
+     are /about-us (legacy PHP URLs). GitHub Pages has no rewrite rules, so
+     this file serves at /about and forwards. On Apache the
+     public/.htaccess 301s fire first and this file is never reached. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redirecting to /about-us</title>
+<link rel="canonical" href="/about-us">
+<meta http-equiv="refresh" content="0; url=/about-us">
+<script>location.replace("/about-us" + location.search + location.hash);</script>
+</head>
+<body>
+<p>This page has moved to <a href="/about-us">/about-us</a>.</p>
+</body>
+</html>
