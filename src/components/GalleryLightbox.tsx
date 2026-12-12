@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Icon from "./Icon";
 
 export interface GalleryImage {
@@ -15,11 +15,35 @@ export default function GalleryLightbox({
   images: GalleryImage[];
 }) {
   const [open, setOpen] = useState<number | null>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const triggerRef = useRef<HTMLElement | null>(null);
+
+  // Move focus into the dialog on open, back to the thumbnail on close.
+  useEffect(() => {
+    if (open !== null) closeRef.current?.focus();
+    else triggerRef.current?.focus();
+  }, [open === null]);
 
   useEffect(() => {
     if (open === null) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setOpen(null);
+      if (e.key === "Tab" && dialogRef.current) {
+        const focusables = dialogRef.current.querySelectorAll<HTMLElement>(
+          "button, [href], iframe, [tabindex]:not([tabindex='-1'])",
+        );
+        if (!focusables.length) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
       if (e.key === "ArrowRight")
         setOpen((v) => (v === null ? v : (v + 1) % images.length));
       if (e.key === "ArrowLeft")
@@ -38,7 +62,10 @@ export default function GalleryLightbox({
           <div key={image.full} className="w-full px-3 pb-6 sm:w-1/2 lg:w-1/4">
             <button
               type="button"
-              onClick={() => setOpen(i)}
+              onClick={(e) => {
+                triggerRef.current = e.currentTarget;
+                setOpen(i);
+              }}
               className="block w-full cursor-pointer overflow-hidden rounded-whc p-0 shadow-whc"
               aria-label={`Enlarge ${image.alt || "photo"}`}
             >
@@ -55,6 +82,7 @@ export default function GalleryLightbox({
       </div>
       {open !== null && (
         <div
+          ref={dialogRef}
           role="dialog"
           aria-modal="true"
           aria-label={images[open].alt || "Photo"}
@@ -91,6 +119,7 @@ export default function GalleryLightbox({
             <Icon name="chevron-right" />
           </button>
           <button
+            ref={closeRef}
             type="button"
             aria-label="Close"
             className="absolute top-4 right-4 cursor-pointer rounded-full bg-surface/90 p-2 text-2xl text-ink"

@@ -6,7 +6,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "Terms of Service",
   "keywords": "terms of service, tos, webhosting.coop",
   "description": "Read the WebHosting.coop terms of service for membership and web hosting services.",
-  "path": "/terms-of-service",
+  "path": "/terms-of-service/",
   "ogTitle": "Terms of Service",
   "ogDescription": "Read the WebHosting.coop terms of service for membership and web hosting services.",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"
@@ -63,7 +63,8 @@ export default function TermsOfServicePage() {
             </h3>
             <p>
               Payment is accepted via Credit Card or PayPal. Payments must be initiated via the membership area. Invoices must be paid in full to prevent a disruption of service. Invoice past due notifications will be sent to the primary email address stored for the membership.
-              <h3>
+            </p>
+            <h3>
                 Cancellation and Refunds
               </h3>
               <p>
@@ -116,7 +117,8 @@ export default function TermsOfServicePage() {
               </h3>
               <p>
                 If you are registering a domain name, using or transferring a previously registered domain name, you acknowledge and agree that use of the domain name is also subject to the policies of the Internet Corporation for Assigned Names and Numbers (“ICANN”), including their Registration Rights and Responsibilities.
-                <h3>
+            </p>
+            <h3>
                   Changes
                 </h3>
                 <p>
@@ -151,8 +153,6 @@ export default function TermsOfServicePage() {
                   <br />
                   Policy Published: November 15, 2013
                 </p>
-              </p>
-            </p>
           </div>
         </div>
       </div>

@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "Datacenter / Technology - WebHosting.coop",
   "keywords": "datacenters, data centers, technology, network, webhosting.coop",
   "description": "Learn about WebHosting.coop's data centers and network.",
-  "path": "/datacenters-technology",
+  "path": "/datacenters-technology/",
   "ogTitle": "Datacenter / Technology - WebHosting.coop",
   "ogDescription": "Learn about WebHosting.coop's data centers and network.",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"
@@ -156,7 +156,7 @@ export default function DatacentersTechnologyPage() {
                 <p>
                   GG Bailey, Artist
                   <br />
-                  <a href="http://www.ggbaileyartwork.com" title="GG Bailey Artwork">
+                  <a href="https://www.ggbaileyartwork.com" title="GG Bailey Artwork">
                     www.ggbaileyartwork.com
                   </a>
                 </p>

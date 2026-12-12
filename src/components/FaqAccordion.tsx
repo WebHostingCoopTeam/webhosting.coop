@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import { useId, useState, type ReactNode } from "react";
 import Icon from "./Icon";
 
 export function FaqAccordion({
@@ -27,12 +27,14 @@ export function FaqItem({
   children: ReactNode;
 }) {
   const [open, setOpen] = useState(defaultOpen);
+  const panelId = useId().replace(/[^a-zA-Z0-9]/g, "");
   return (
     <div className="mb-3 overflow-hidden rounded-whc border border-line bg-[var(--site-card-bg)]">
       <h4 className="m-0">
         <button
           type="button"
           aria-expanded={open}
+          aria-controls={panelId}
           onClick={() => setOpen((v) => !v)}
           className={
             open
@@ -44,7 +46,7 @@ export function FaqItem({
           <Icon name={open ? "minus" : "plus"} />
         </button>
       </h4>
-      <div hidden={!open} className="px-5 py-4">
+      <div id={panelId} role="region" hidden={!open} className="px-5 py-4">
         {children}
       </div>
     </div>

@@ -7,7 +7,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "WebHosting.coop Membership: Become a WebHosting.coop Member Today and Experience the Benefits of Joining a Cooperative Association!",
   "keywords": "Cooperative Association, Cooperative Membership, Membership, Cooperative, Coop, WebHosting.coop Membership, Membership",
   "description": "Become a member today and start reaping the benefits of joining a non-profit web hosting cooperative association!",
-  "path": "/membership",
+  "path": "/membership/",
   "ogTitle": "WebHosting.coop Membership: Become a WebHosting.coop Member Today and Experience the Benefits of Joining a Cooperative Association!",
   "ogDescription": "Become a member today and start reaping the benefits of joining a non-profit web hosting cooperative association!",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"

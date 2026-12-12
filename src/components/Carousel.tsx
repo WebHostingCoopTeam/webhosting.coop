@@ -17,6 +17,8 @@ export default function Carousel({
 
   useEffect(() => {
     if (paused || slides.length < 2) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches)
+      return;
     const t = setInterval(
       () => setActive((v) => (v + 1) % slides.length),
       intervalMs,
@@ -30,8 +32,13 @@ export default function Carousel({
   return (
     <div
       className="relative"
+      role="region"
+      aria-roledescription="carousel"
+      aria-label="Testimonials"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
+      onFocus={() => setPaused(true)}
+      onBlur={() => setPaused(false)}
     >
       {slides.map((slide, i) => (
         <div key={i} hidden={active !== i} aria-hidden={active !== i}>

@@ -1,6 +1,13 @@
 "use client";
 
-import { Children, useId, useState, type ReactNode } from "react";
+import {
+  Children,
+  useId,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type ReactNode,
+} from "react";
 
 export default function Tabs({
   labels,
@@ -15,6 +22,23 @@ export default function Tabs({
   const baseId = useId().replace(/[^a-zA-Z0-9]/g, "");
   const panels = Children.toArray(children);
   const vertical = orientation === "vertical";
+  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
+
+  // WAI-ARIA tabs pattern: roving tabindex, arrows move + activate.
+  const onKeyDown = (e: KeyboardEvent, i: number) => {
+    const last = labels.length - 1;
+    let next: number | null = null;
+    if (e.key === "Home") next = 0;
+    else if (e.key === "End") next = last;
+    else if (e.key === (vertical ? "ArrowDown" : "ArrowRight"))
+      next = i === last ? 0 : i + 1;
+    else if (e.key === (vertical ? "ArrowUp" : "ArrowLeft"))
+      next = i === 0 ? last : i - 1;
+    if (next === null) return;
+    e.preventDefault();
+    setActive(next);
+    tabRefs.current[next]?.focus();
+  };
 
   return (
     <div className={vertical ? "flex w-full flex-col gap-6 md:flex-row" : "w-full"}>
@@ -32,10 +56,15 @@ export default function Tabs({
             <button
               type="button"
               role="tab"
+              ref={(el) => {
+                tabRefs.current[i] = el;
+              }}
               id={`${baseId}-tab-${i}`}
               aria-selected={active === i}
               aria-controls={`${baseId}-panel-${i}`}
+              tabIndex={active === i ? 0 : -1}
               onClick={() => setActive(i)}
+              onKeyDown={(e) => onKeyDown(e, i)}
               className={
                 active === i
                   ? "w-full cursor-pointer border-l-4 border-primary bg-surface px-4 py-3 text-left text-sm font-bold uppercase tracking-wider text-primary"
@@ -55,6 +84,9 @@ export default function Tabs({
             id={`${baseId}-panel-${i}`}
             aria-labelledby={`${baseId}-tab-${i}`}
             hidden={active !== i}
+            // Panels contain legacy -mx-3 rows, which need a px-3
+            // parent or they overflow the viewport by 8px.
+            className="px-3"
           >
             {panel}
           </div>

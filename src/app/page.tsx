@@ -33,7 +33,7 @@ export default function HomePage() {
             </h2>
           </div>
           <div className="-mx-3 flex flex-wrap">
-            <div className="lg:w-full px-3">
+            <div className="w-full px-3">
               <VideoButton videoId="YUddTrEyuXk" className="video-btn" showFooter>
                 <img src="/images/home-page/play.png" alt="" />
               </VideoButton>
@@ -41,7 +41,7 @@ export default function HomePage() {
           </div>
           <div className="lg:w-full px-3">
             <div>
-              <a href="/website-hosting" className="btn btn-contrast rounded btn-order" style={{ margin: "20px 0 0 0" }}>
+              <a href="/website-hosting/" className="btn btn-contrast rounded btn-order" style={{ margin: "20px 0 0 0" }}>
                 <Icon name="search" />{' '}
                 View Website Hosting
               </a>
@@ -67,12 +67,12 @@ export default function HomePage() {
             <div className="sm:w-full px-3">
               <div className="sm:w-2/12 sm:ml-1/12 show px-3">
                 <h2>
-                  <a href="/domain-names" title="Website Hosting">
+                  <a href="/domain-names/" title="Domain Names">
                     Domain Names
                   </a>
                 </h2>
                 <p>
-                  <a href="/domain-names">
+                  <a href="/domain-names/" aria-label="Domain Names">
                     <img src="/images/template/domains.svg" alt="" />
                   </a>
                 </p>
@@ -80,7 +80,7 @@ export default function HomePage() {
                   Get a website online and gain wisdom from real-life development
                 </p>
                 <p>
-                  <a href="/domain-names" className="btn btn-ghost btn-lg">
+                  <a href="/domain-names/" className="btn btn-ghost btn-lg">
                     View Domains{' '}
                     <Icon name="chevron-right" />
                   </a>
@@ -88,12 +88,12 @@ export default function HomePage() {
               </div>
               <div className="sm:w-2/12 show px-3">
                 <h2>
-                  <a href="/website-hosting" title="Website Hosting">
+                  <a href="/website-hosting/" title="Website Hosting">
                     Website Hosting
                   </a>
                 </h2>
                 <p>
-                  <a href="/website-hosting">
+                  <a href="/website-hosting/" aria-label="Website Hosting">
                     <img src="/images/template/websites.svg" alt="" />
                   </a>
                 </p>
@@ -101,7 +101,7 @@ export default function HomePage() {
                   Get a website online and start enjoying feature-rich website hosting
                 </p>
                 <p>
-                  <a href="/website-hosting" className="btn btn-ghost btn-lg">
+                  <a href="/website-hosting/" className="btn btn-ghost btn-lg">
                     View Hosting{' '}
                     <Icon name="chevron-right" />
                   </a>
@@ -109,12 +109,12 @@ export default function HomePage() {
               </div>
               <div className="sm:w-2/12 show px-3">
                 <h2>
-                  <a href="/cloud-hosting" title="Cloud Hosting">
+                  <a href="/cloud-hosting/" title="Cloud Hosting">
                     Cloud Hosting
                   </a>
                 </h2>
                 <p>
-                  <a href="/cloud-hosting">
+                  <a href="/cloud-hosting/" aria-label="Cloud Hosting">
                     <img src="/images/template/clouds.svg" alt="" />
                   </a>
                 </p>
@@ -122,7 +122,7 @@ export default function HomePage() {
                   Host your application or website in the WebHosting.coop cloud
                 </p>
                 <p>
-                  <a href="/cloud-hosting" className="btn btn-ghost btn-lg">
+                  <a href="/cloud-hosting/" className="btn btn-ghost btn-lg">
                     View Hosting{' '}
                     <Icon name="chevron-right" />
                   </a>
@@ -130,12 +130,12 @@ export default function HomePage() {
               </div>
               <div className="sm:w-2/12 show px-3">
                 <h2>
-                  <a href="/dedicated-hosting" title="Dedicated Hosting">
+                  <a href="/dedicated-hosting/" title="Dedicated Hosting">
                     Dedicated Hosting
                   </a>
                 </h2>
                 <p>
-                  <a href="/dedicated-hosting">
+                  <a href="/dedicated-hosting/" aria-label="Dedicated Hosting">
                     <img src="/images/template/servers.svg" alt="" />
                   </a>
                 </p>
@@ -143,7 +143,7 @@ export default function HomePage() {
                   Receive high performance dedicated hosting at an affordable cost
                 </p>
                 <p>
-                  <a href="/dedicated-hosting" className="btn btn-ghost btn-lg">
+                  <a href="/dedicated-hosting/" className="btn btn-ghost btn-lg">
                     View Hosting{' '}
                     <Icon name="chevron-right" />
                   </a>
@@ -151,12 +151,12 @@ export default function HomePage() {
               </div>
               <div className="sm:w-2/12 show px-3">
                 <h2>
-                  <a href="/enterprise-hosting" title="Enterprise Hosting">
+                  <a href="/enterprise-hosting/" title="Enterprise Hosting">
                     Enterprise Hosting
                   </a>
                 </h2>
                 <p>
-                  <a href="/enterprise-hosting">
+                  <a href="/enterprise-hosting/" aria-label="Enterprise Hosting">
                     <img src="/images/template/enterprise.svg" alt="" />
                   </a>
                 </p>
@@ -164,7 +164,7 @@ export default function HomePage() {
                   Cluster your web hosting environments to gain the ultimate advantage
                 </p>
                 <p>
-                  <a href="/enterprise-hosting" className="btn btn-ghost btn-lg">
+                  <a href="/enterprise-hosting/" className="btn btn-ghost btn-lg">
                     View Hosting{' '}
                     <Icon name="chevron-right" />
                   </a>
@@ -182,14 +182,14 @@ export default function HomePage() {
               <img src="/images/home-page/testimonial-logo1.png" alt="GG Bailey Artwork" />
             </div>
             <div className="lg:w-9/12 md:w-9/12 sm:w-9/12 w-full px-3">
-              <h5>
+              <p className="testimonial-quote">
                 “ WebHosting.coop is always there when I need them and the service is amazing!”
-              </h5>
+              </p>
               <div className="author">
                 <p>
                   John Smith, Director of Operations
                   <br />
-                  <a href="http://ggbailey48.com" title="GG Bailey Artwork">
+                  <a href="https://ggbailey48.com" title="GG Bailey Artwork">
                     www.ggbailey48.com
                   </a>
                 </p>
@@ -224,7 +224,7 @@ export default function HomePage() {
                     <p>
                       WebHosting.coop is a democratically controlled enterprise. Members can vote on important topics that affect the cooperative via our online TownHall. Have an idea for a new feature? We want to hear about it.
                     </p>
-                    <a href="/about-coop" type="button" className="btn btn-ghost rounded btn-lg">
+                    <a href="/about-coop/" className="btn btn-ghost rounded btn-lg">
                       Learn More{' '}
                       <Icon name="chevron-right" />
                     </a>
@@ -244,7 +244,7 @@ export default function HomePage() {
                     <p>
                       All profit is redistributed back into the company to help reassure and maintain a high quality of service. Any left over profit, at the end of the year, is to be given to the most voted charity.
                     </p>
-                    <a href="/about-coop" type="button" className="btn btn-ghost rounded btn-lg">
+                    <a href="/about-coop/" className="btn btn-ghost rounded btn-lg">
                       Learn More{' '}
                       <Icon name="chevron-right" />
                     </a>
@@ -264,7 +264,7 @@ export default function HomePage() {
                     <p>
                       WebHosting.coop operates one of the most redundant and efficient networks in the industry. With multi-region and multi-datacenter locations, WebHosting.coop ensures optimum uptime and recovery.
                     </p>
-                    <a href="/datacenters-technology" type="button" className="btn btn-ghost rounded btn-lg">
+                    <a href="/datacenters-technology/" className="btn btn-ghost rounded btn-lg">
                       Learn More{' '}
                       <Icon name="chevron-right" />
                     </a>
@@ -284,7 +284,7 @@ export default function HomePage() {
                     <p>
                       All of our public meetings are held digitally online for everyone to see. It is then achieved in our online TownHall. Also, we will disclose important transparent business documents to our members.
                     </p>
-                    <a href="/datacenters-technology" type="button" className="btn btn-ghost rounded btn-lg">
+                    <a href="/datacenters-technology/" className="btn btn-ghost rounded btn-lg">
                       Learn More{' '}
                       <Icon name="chevron-right" />
                     </a>
@@ -296,13 +296,13 @@ export default function HomePage() {
           </div>
           <div className="-mx-3 flex flex-wrap">
             <div className="lg:w-full index-logos px-3">
-              <img className="logo-google" alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
-              <img className="logo-intel" alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
-              <img className="logo-cisco" alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
-              <img className="logo-cpanel" alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
-              <img className="logo-odin" alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
-              <img className="logo-microsoft" alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
-              <img className="logo-openstack" alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
+              <img className="logo-google" alt="Google" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
+              <img className="logo-intel" alt="Intel" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
+              <img className="logo-cisco" alt="Cisco" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
+              <img className="logo-cpanel" alt="cPanel" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
+              <img className="logo-odin" alt="Odin" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
+              <img className="logo-microsoft" alt="Microsoft" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
+              <img className="logo-openstack" alt="OpenStack" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABUAQMAAABa71weAAAAA1BMVEX///+nxBvIAAAAAXRSTlMAQObYZgAAABZJREFUeNpjYBgFo2AUjIJRMAoGHgAABpAAAfENhlYAAAAASUVORK5CYII=" />
             </div>
           </div>
         </div>

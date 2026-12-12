@@ -43,9 +43,14 @@ export default function ContactForm() {
       <div style={{ padding: "5px" }}>
         <div className="-mx-3 flex flex-wrap">
           <div className="w-full px-3 sm:w-1/2">
+            <label className="sr-only" htmlFor="contact-firstname">
+              First name
+            </label>
             <input
               className="form-control"
+              id="contact-firstname"
               name="firstname"
+              autoComplete="given-name"
               placeholder="First name"
               type="text"
               required
@@ -54,9 +59,14 @@ export default function ContactForm() {
             />
           </div>
           <div className="w-full px-3 sm:w-1/2">
+            <label className="sr-only" htmlFor="contact-lastname">
+              Last name
+            </label>
             <input
               className="form-control"
+              id="contact-lastname"
               name="lastname"
+              autoComplete="family-name"
               placeholder="Last name"
               type="text"
               required
@@ -67,9 +77,14 @@ export default function ContactForm() {
         </div>
         <div className="-mx-3 flex flex-wrap">
           <div className="w-full px-3">
+            <label className="sr-only" htmlFor="contact-email">
+              E-mail
+            </label>
             <input
               className="form-control"
+              id="contact-email"
               name="email"
+              autoComplete="email"
               placeholder="E-mail"
               type="email"
               required
@@ -80,11 +95,16 @@ export default function ContactForm() {
         </div>
         <div className="-mx-3 flex flex-wrap">
           <div className="w-full px-3">
+            <label className="sr-only" htmlFor="contact-phone">
+              Phone Number
+            </label>
             <input
               className="form-control"
+              id="contact-phone"
               name="phone"
+              autoComplete="tel"
               placeholder="Phone Number"
-              type="text"
+              type="tel"
               required
               value={fields.phone}
               onChange={set("phone")}
@@ -93,9 +113,13 @@ export default function ContactForm() {
         </div>
         <div className="-mx-3 flex flex-wrap">
           <div className="w-full px-3">
+            <label className="sr-only" htmlFor="contact-comment">
+              Message
+            </label>
             <textarea
               style={{ resize: "vertical" }}
               className="form-control"
+              id="contact-comment"
               placeholder="Message..."
               rows={6}
               name="comment"

@@ -37,34 +37,34 @@ export const metadata: Metadata = {
  * the legacy URLs stable with no hashed asset names.
  */
 const HEADER_LOCAL_NAV: [string, string][] = [
-  ["/domain-names", "Domain Names"],
-  ["/cloud-hosting", "Cloud Hosting"],
-  ["/dedicated-hosting", "Dedicated Hosting"],
-  ["/enterprise-hosting", "Enterprise Hosting"],
+  ["/domain-names/", "Domain Names"],
+  ["/cloud-hosting/", "Cloud Hosting"],
+  ["/dedicated-hosting/", "Dedicated Hosting"],
+  ["/enterprise-hosting/", "Enterprise Hosting"],
 ];
 
 /* Legacy COMPANY grouping: About/Contact (unified nav) plus these
    render in the header's Company dropdown. */
 const HEADER_COMPANY_NAV: [string, string][] = [
-  ["/about-coop", "About .COOP"],
-  ["/datacenters-technology", "Technology"],
+  ["/about-coop/", "About .COOP"],
+  ["/datacenters-technology/", "Technology"],
 ];
 
 const FOOTER_LOCAL_NAV: [string, string, string][] = [
-  ["/cloud-hosting", "Cloud Hosting", "Cloud Hosting"],
-  ["/dedicated-hosting", "Dedicated Hosting", "Dedicated Hosting"],
-  ["/enterprise-hosting", "Enterprise Hosting", "Enterprise Hosting"],
-  ["/domain-names", "Domain Names", "Domain Names"],
-  ["/about-coop", "About .COOP", "About .COOP"],
-  ["/datacenters-technology", "Datacenters and Technology", "Technology"],
+  ["/cloud-hosting/", "Cloud Hosting", "Cloud Hosting"],
+  ["/dedicated-hosting/", "Dedicated Hosting", "Dedicated Hosting"],
+  ["/enterprise-hosting/", "Enterprise Hosting", "Enterprise Hosting"],
+  ["/domain-names/", "Domain Names", "Domain Names"],
+  ["/about-coop/", "About .COOP", "About .COOP"],
+  ["/datacenters-technology/", "Datacenters and Technology", "Technology"],
   // Legacy /non-profits and /cooperatives were dead links; point them
   // at the closest live pages (as the pre-chrome footer did).
-  ["/membership", "Non-Profits", "Non-Profits"],
-  ["/about-coop", "Cooperative Associations", "Cooperatives"],
-  ["/support", "Technical Support", "Support"],
+  ["/membership/", "Non-Profits", "Non-Profits"],
+  ["/about-coop/", "Cooperative Associations", "Cooperatives"],
+  ["/support/", "Technical Support", "Support"],
   // Legacy /knowledgebase was a dead link.
-  ["/support", "Knowledgebase", "Knowledgebase"],
-  ["/report-abuse", "Report Abuse", "Report Abuse"],
+  ["/support/", "Knowledgebase", "Knowledgebase"],
+  ["/report-abuse/", "Report Abuse", "Report Abuse"],
 ];
 
 export default function RootLayout({ children }: { children: ReactNode }) {
@@ -77,6 +77,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
       <body className="font-sans text-body antialiased">
+        <a href="#main-content" className="skip-link">
+          Skip to main content
+        </a>
         <ThemeProvider>
           <TopBar site="main" showThemeChooser />
           <Header
@@ -102,7 +105,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               </>
             }
           />
-          <main>{children}</main>
+          <main id="main-content" tabIndex={-1}>{children}</main>
           <Footer
             site="main"
             logoSrc="/images/template/new-footer-logo.svg"
@@ -136,13 +139,13 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                   </Link>
                 </span>
                 <span className="whc-footer-legal-links">
-                  <Link href="/privacy-policy">Privacy Policy</Link>
+                  <Link href="/privacy-policy/">Privacy Policy</Link>
                   {" · "}
-                  <Link href="/terms-of-service">TOS</Link>
+                  <Link href="/terms-of-service/">TOS</Link>
                   {" · "}
                   <em>
                     <a
-                      href="http://www.freepik.com"
+                      href="https://www.freepik.com"
                       target="_blank"
                       rel="noreferrer"
                       title="Good People! <3"

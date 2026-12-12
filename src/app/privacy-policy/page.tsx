@@ -6,7 +6,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "Privacy Policy",
   "keywords": "privacy policy, webhosting.coop, cooperative web hosting",
   "description": "Read the WebHosting.coop privacy policy: what information we collect, how we use it, and the choices you have.",
-  "path": "/privacy-policy",
+  "path": "/privacy-policy/",
   "ogTitle": "Privacy Policy",
   "ogDescription": "Read the WebHosting.coop privacy policy: what information we collect, how we use it, and the choices you have.",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"

@@ -20,7 +20,11 @@ export default function DomainSearch({ id }: { id: string }) {
           name="domain"
           placeholder="eg. example.com"
           autoCapitalize="none"
-          title=""
+          autoCorrect="off"
+          spellCheck={false}
+          autoComplete="off"
+          inputMode="url"
+          required
           aria-label="Domain name"
         />
         <span className="flex shrink-0">

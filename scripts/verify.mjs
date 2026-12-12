@@ -1,8 +1,11 @@
 #!/usr/bin/env node
 /**
  * Post-build checks over the static export (out/):
- *  - all 15 routes exported
- *  - internal links/assets resolve, anchors exist, no internal .php hrefs
+ *  - all 15 routes exported (trailing-slash layout: route/index.html)
+ *  - robots.txt, sitemap.xml, favicon.ico, branded 404 present
+ *  - internal links/assets resolve, anchors exist, no internal .php
+ *    hrefs, no http:// hrefs, every <img> carries an alt attribute
+ *  - canonicals use the trailing-slash form
  *  - no legacy library/tracker/placeholder strings in source or export
  * Usage: pnpm build && node scripts/verify.mjs [outDir]
  */
@@ -18,27 +21,55 @@ const ROUTES = [
   "enterprise-hosting", "membership", "privacy-policy", "report-abuse",
   "support", "terms-of-service", "website-hosting",
 ];
+const routeFile = (route) =>
+  route === "index"
+    ? join(out, "index.html")
+    : join(out, route, "index.html");
 
 let failures = 0;
 const fail = (msg) => { failures++; console.log("FAIL", msg); };
 
 for (const route of ROUTES) {
-  if (!existsSync(join(out, `${route}.html`))) fail(`missing route ${route}.html`);
+  if (!existsSync(routeFile(route))) fail(`missing route ${route}/index.html`);
 }
 console.log(`routes: ${ROUTES.length} expected`);
 
+for (const file of ["robots.txt", "sitemap.xml", "favicon.ico", "404.html"]) {
+  if (!existsSync(join(out, file))) fail(`missing ${file}`);
+}
+if (existsSync(join(out, "404.html"))) {
+  const notFound = readFileSync(join(out, "404.html"), "utf8");
+  if (!notFound.includes("Page Not Found")) fail("404.html is not the branded page");
+}
+if (existsSync(join(out, "sitemap.xml"))) {
+  const sitemap = readFileSync(join(out, "sitemap.xml"), "utf8");
+  for (const route of ROUTES) {
+    const url = route === "index"
+      ? "https://webhosting.coop/"
+      : `https://webhosting.coop/${route}/`;
+    if (!sitemap.includes(url)) fail(`sitemap missing ${url}`);
+  }
+}
+
 const htmlByRoute = new Map();
 for (const route of ROUTES) {
-  const file = join(out, `${route}.html`);
+  const file = routeFile(route);
   if (existsSync(file)) htmlByRoute.set(route, readFileSync(file, "utf8"));
 }
 const idsOf = (html) => new Set([...html.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]));
 
 let internal = 0, dead = 0, phpHrefs = 0, anchors = 0, deadAnchors = 0;
+let httpHrefs = 0, imgsNoAlt = 0;
 for (const [route, html] of htmlByRoute) {
+  const canonical = html.match(/rel="canonical" href="([^"]*)"/)?.[1];
+  if (!canonical?.endsWith("/")) fail(`${route}: canonical not trailing-slash: ${canonical}`);
+  for (const m of html.matchAll(/<img[^>]*>/g)) {
+    if (!/ alt=/.test(m[0])) { imgsNoAlt++; fail(`${route}: img without alt: ${m[0].slice(0, 80)}`); }
+  }
   for (const m of html.matchAll(/ (?:href|src)="([^"]*)"/g)) {
     const url = m[1].replace(/&amp;/g, "&");
-    if (/^(https?:|mailto:|tel:|data:)/.test(url)) continue;
+    if (url.startsWith("http://")) { httpHrefs++; fail(`${route}: http:// href ${url}`); continue; }
+    if (/^(https:|mailto:|tel:|data:)/.test(url)) continue;
     if (url.startsWith("#")) {
       anchors++;
       if (url.length > 1 && !idsOf(html).has(url.slice(1))) {
@@ -64,12 +95,12 @@ for (const [route, html] of htmlByRoute) {
     }
   }
 }
-console.log(`internal links/assets: ${internal}, dead: ${dead}, internal .php hrefs: ${phpHrefs}`);
+console.log(`internal links/assets: ${internal}, dead: ${dead}, internal .php hrefs: ${phpHrefs}, http:// hrefs: ${httpHrefs}, imgs without alt: ${imgsNoAlt}`);
 console.log(`anchors checked: ${anchors}, dead: ${deadAnchors}`);
 
 // Note: /bootstrap/ alone is not banned -- "Bootstrap" is timeline copy
 // on About Us; only the library assets are.
-const BANNED = [/jquery/i, /bootstrap(\.min)?\.(css|js)/i, /chaport/i, /UA-74901010/, /plus\.google/, /placehold\.it/, /uifaces/, /baguette/i, /tech\.webhosting\.coop/];
+const BANNED = [/jquery/i, /bootstrap(\.min)?\.(css|js)/i, /chaport/i, /UA-74901010/, /plus\.google/, /placehold\.it/, /uifaces/, /baguette/i, /tech\.webhosting\.coop/, /\/p&gt;/];
 function walk(dir, exts, acc = []) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     const p = join(dir, entry.name);

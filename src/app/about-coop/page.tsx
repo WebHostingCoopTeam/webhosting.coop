@@ -7,7 +7,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "About Cooperative Associations: Learn About All the Advantages of Joining a Cooperative Association",
   "keywords": "Cooperative association, cooperative, coop, cooperatives, about cooperatives associations, about,",
   "description": "Find out what a cooperative association is, how they work, and the 7 guiding principles for which they are built upon.",
-  "path": "/about-coop",
+  "path": "/about-coop/",
   "ogTitle": "About WebHosting.coop Cooperative Association: Learn About WebHosting.coop, Our Team, Our Data centers, and Our History",
   "ogDescription": "Find out what a cooperative association is, how they work, and the 7 guiding principles for which they are built upon.",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"
@@ -286,14 +286,14 @@ export default function AboutCoopPage() {
                 4. Purchasing or Shared Cooperatives
               </h4>
               <p>
-                Purchasing cooperatives combine member demand to achieve better pricing, availability, and delivery of products or services. The members of purchasing cooperatives are businesses or organizations, rather than individual consumers, that use the cooperative to more efficiently manage their operations. Purchasing co-ops are used by hospitals, independent retail stores, farm supply cooperatives and educational institutions for cost-effective wholesale purchases. /p&gt;
-                <h4>
-                  Multi-Stakeholder Cooperatives
+                Purchasing cooperatives combine member demand to achieve better pricing, availability, and delivery of products or services. The members of purchasing cooperatives are businesses or organizations, rather than individual consumers, that use the cooperative to more efficiently manage their operations. Purchasing co-ops are used by hospitals, independent retail stores, farm supply cooperatives and educational institutions for cost-effective wholesale purchases.
+              </p>
+              <h4>
+                5. Multi-Stakeholder Cooperatives
                 </h4>
                 <p>
                   Also referred to as hybrid or solidarity model cooperatives, multi-stakeholder cooperatives are owned by two or more types of members who have different roles and interests in an enterprise that more broadly benefits them all. Member classes may include consumers (either individuals or businesses), producers, workers, or investors.
                 </p>
-              </p>
             </FaqItem>
           </FaqAccordion>
         </div>

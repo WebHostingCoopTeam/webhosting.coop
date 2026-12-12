@@ -411,3 +411,86 @@ div:has(> div > ul[role="tablist"]) { clear: both; }
 .index-logos .logo-microsoft { height: 76px; }
 .index-logos .logo-openstack { height: 42px; }
 .mainbg .video-btn { display: block; margin-inline: auto; }
+
+/* Bug-hunt round (2026-12-12). Unlayered so these beat the theme
+   package's component rules of equal specificity. */
+
+/* Skip link: off-screen until focused. */
+.skip-link {
+  position: absolute; left: 1rem; top: -100px; z-index: 100;
+  background: var(--whc-primary-deep); color: #fff;
+  padding: 0.6rem 1rem; border-radius: var(--whc-radius);
+  font-weight: 700; text-decoration: none;
+}
+.skip-link:focus-visible { top: 1rem; color: #fff; }
+
+/* Home hero: lighten the scrim further toward the old bright photo
+   (the corridor shot is itself dark; the previous 0.12->0.34 gradient
+   still read as near-black teal). Text shadow keeps white legible. */
+.mainbg {
+  background-image:
+    linear-gradient(180deg, rgb(0 60 90 / 0.04), rgb(0 60 90 / 0.2)),
+    url("/images/dedicated-hosting/dedicated-banner3.jpg");
+}
+.mainbg h1, .mainbg h2 { text-shadow: 0 2px 16px rgb(0 25 45 / 0.8); }
+
+/* Product cards: equal-height flex columns so every card's button
+   shares one baseline (Enterprise wrapped lowest at 640-1100px). */
+@media (min-width: 640px) {
+  #hosting-products .sm\:w-full { display: flex; flex-wrap: wrap; }
+  #hosting-products .show {
+    display: flex; flex-direction: column; align-items: stretch;
+  }
+  #hosting-products .show > p:last-child { margin-top: auto; }
+}
+
+/* Partner logos, optical sizing measured from artwork bounding boxes
+   in the 150x84 canvases: wordmarks land at ~27px artwork height,
+   badge marks (Intel/Cisco/OpenStack) at ~31px. The previous heights
+   rendered Intel/Cisco/OpenStack ~35px and cPanel/Microsoft ~27px. */
+.index-logos .logo-google { height: 52px; }
+.index-logos .logo-intel { height: 38px; }
+.index-logos .logo-cisco { height: 40px; }
+.index-logos .logo-cpanel { height: 82px; }
+.index-logos .logo-odin { height: 58px; }
+.index-logos .logo-microsoft { height: 76px; }
+.index-logos .logo-openstack { height: 36px; }
+
+/* Footer balance: Community carries 15 links (4 unified + 11 local)
+   in 2 columns = 8 rows beside a 4-row nav and a short brand block,
+   leaving a tall empty teal field. Three columns = 5 rows, and the
+   grid gives Community the width it needs. Site-local override; the
+   theme package grid is shared with Townhall/blog/dev. */
+@media (min-width: 900px) {
+  .whc-footer .whc-footer-grid { grid-template-columns: 1.25fr 0.65fr 2.1fr; }
+  .whc-footer .whc-footer-nav-community {
+    grid-template-columns: 1fr 1fr 1fr; column-gap: 1.25rem;
+  }
+}
+
+/* Testimonial quote was an h5; same look, honest semantics. */
+#testimonials .testimonial-quote {
+  font-size: 1.55rem; font-style: italic; font-weight: 400;
+  color: var(--whc-text); line-height: 1.35;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Domain search on narrow screens: input gets its own row instead
+   of being squeezed to a few characters by Transfer/Search. */
+@media (max-width: 560px) {
+  form[id^="frmDomain"] > div { flex-wrap: wrap; row-gap: 0.5rem; }
+  form[id^="frmDomain"] .main-input {
+    flex: 1 1 100%; border-radius: var(--whc-radius);
+  }
+  form[id^="frmDomain"] span { flex: 1 1 100%; }
+  form[id^="frmDomain"] .btn.transfer {
+    flex: 1; border-radius: var(--whc-radius) 0 0 var(--whc-radius);
+  }
+  form[id^="frmDomain"] .btn.search { flex: 1; }
+}

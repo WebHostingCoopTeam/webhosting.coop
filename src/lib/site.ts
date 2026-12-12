@@ -29,7 +29,9 @@ export interface PageMetaInput {
  * $fbimagepath). Empty legacy values were filled in per page; see README.
  */
 export function pageMetadata(input: PageMetaInput): Metadata {
-  const url = input.path === "/" ? `${SITE_URL}/` : `${SITE_URL}${input.path}`;
+  // Canonical form is trailing-slash (see next.config.ts).
+  const path = input.path.endsWith("/") ? input.path : `${input.path}/`;
+  const url = `${SITE_URL}${path}`;
   const ogTitle = input.ogTitle || input.title;
   const ogDescription = input.ogDescription || input.description;
   const ogImage = input.ogImage || DEFAULT_OG_IMAGE;
@@ -39,11 +41,19 @@ export function pageMetadata(input: PageMetaInput): Metadata {
     description: input.description,
     alternates: { canonical: url },
     openGraph: {
-      type: "article",
+      type: "website",
       url,
       title: ogTitle,
       description: ogDescription,
       siteName: "WebHosting.coop Cooperative Association",
+      // Both share images in use (facebook-share.png and the
+      // enterprise banner) are 1509x628.
+      images: [{ url: ogImage, width: 1509, height: 628, alt: ogTitle }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: ogTitle,
+      description: ogDescription,
       images: [ogImage],
     },
     other: { "fb:app_id": "486632402007384" },

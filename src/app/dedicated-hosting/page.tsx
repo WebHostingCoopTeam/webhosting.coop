@@ -7,7 +7,7 @@ export const metadata: Metadata = pageMetadata({
   "title": "Dedicated Hosting: Experience The Power Of Dedicated Hosting from WebHosting.coop!",
   "keywords": "Dedicated Hosting, Dedicated Servers, Hosting, Bare Metal, Bare Metal Servers, Dedicated",
   "description": "Get high performance dedicated hosting Today! Browse our selection of bare metal dedicated servers at affordable prices.",
-  "path": "/dedicated-hosting",
+  "path": "/dedicated-hosting/",
   "ogTitle": "Dedicated Hosting: Experience The Power Of Dedicated Hosting from WebHosting.coop!",
   "ogDescription": "Dedicated Hosting, Dedicated Servers, Hosting, Bare Metal, Bare Metal Servers, Dedicated",
   "ogImage": "https://webhosting.coop/images/facebook-share.png"
@@ -639,7 +639,7 @@ export default function DedicatedHostingPage() {
                 WebHosting.coop operates one of the most efficient and redundant networks in the industry. We have partnered with a variety of datacenters in order to maintain multi-datacenter and multi-region network redundancy. The data centers are SAE 16 SAS 70 certified and are equipped with top-of-the-line data center technology.
               </p>
               <p>
-                <a href="/datacenters-technology" className="btn btn-inverted-ghost btn-a">
+                <a href="/datacenters-technology/" className="btn btn-inverted-ghost btn-a">
                   Learn More{' '}
                   <Icon name="chevron-right" />
                 </a>

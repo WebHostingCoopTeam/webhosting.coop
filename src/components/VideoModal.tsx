@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import Icon from "./Icon";
 
@@ -23,11 +23,37 @@ export function VideoButton({
   children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const triggerRef = useRef<HTMLButtonElement>(null);
+
+  // Move focus into the dialog on open, back to the trigger on close.
+  useEffect(() => {
+    if (open) closeRef.current?.focus();
+    else if (dialogRef.current?.dataset.wasOpen)
+      triggerRef.current?.focus();
+  }, [open]);
 
   useEffect(() => {
     if (!open) return;
+    if (dialogRef.current) dialogRef.current.dataset.wasOpen = "1";
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setOpen(false);
+      if (e.key === "Tab" && dialogRef.current) {
+        const focusables = dialogRef.current.querySelectorAll<HTMLElement>(
+          "button, [href], iframe, [tabindex]:not([tabindex='-1'])",
+        );
+        if (!focusables.length) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     };
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
@@ -36,15 +62,19 @@ export function VideoButton({
   return (
     <>
       <button
+        ref={triggerRef}
         type="button"
         className={className}
         style={style}
+        aria-label="Play the WebHosting.coop video"
+        aria-haspopup="dialog"
         onClick={() => setOpen(true)}
       >
         {children}
       </button>
       {
         <div
+          ref={dialogRef}
           hidden={!open}
           role="dialog"
           aria-modal="true"
@@ -61,10 +91,11 @@ export function VideoButton({
             onClick={(e) => e.stopPropagation()}
           >
             <div className="mb-2 flex items-center justify-between">
-              <h4 className="m-0 font-bold text-ink">
+              <h2 className="m-0 text-lg font-bold text-ink">
                 WebHosting.coop - Non-Profit Web Hosting
-              </h4>
+              </h2>
               <button
+                ref={closeRef}
                 type="button"
                 aria-label="Close"
                 onClick={() => setOpen(false)}
@@ -78,7 +109,7 @@ export function VideoButton({
                 className="h-full w-full"
                 src={
                   open
-                    ? `https://www.youtube.com/embed/${videoId}?autoplay=1&showinfo=0&modestbranding=1&rel=0`
+                    ? `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&showinfo=0&modestbranding=1&rel=0`
                     : undefined
                 }
                 title="WebHosting.coop video"
@@ -108,7 +139,7 @@ export function VideoButton({
                 </div>
                 <div className="w-full px-3 text-center sm:w-1/3">
                   <Link
-                    href="/website-hosting"
+                    href="/website-hosting/"
                     className="btn btn-contrast btn-large rounded"
                     style={{ margin: "20px" }}
                   >
@@ -139,7 +170,7 @@ export function YouTubeEmbed({ videoId }: { videoId: string }) {
     <div className="mx-auto mt-10 aspect-video w-full max-w-3xl">
       <iframe
         className="h-full w-full border border-body shadow-whc"
-        src={`https://www.youtube.com/embed/${videoId}`}
+        src={`https://www.youtube-nocookie.com/embed/${videoId}`}
         title="WebHosting.coop video"
         allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
         allowFullScreen
