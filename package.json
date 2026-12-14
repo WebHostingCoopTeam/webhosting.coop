@@ -8,7 +8,7 @@
   "description": "The main site for WebHosting.coop (static Next.js export)",
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.5",
-    "@types/node": "24.19.5",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "postcss": "8.5.35",
